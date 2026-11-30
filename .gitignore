@@ -9,3 +9,11 @@ __pycache__/
 runs/
 reference-gallery/*
 !reference-gallery/README.md
+!reference-gallery/[0-9]*/
+reference-gallery/[0-9]*/*
+!reference-gallery/[0-9]*/*.webp
+!reference-gallery/[0-9]*/*.jpg
+!reference-gallery/[0-9]*/*.jpeg
+!reference-gallery/[0-9]*/*.png
+!reference-gallery/[0-9]*/capture.json
+!reference-gallery/[0-9]*/source.txt

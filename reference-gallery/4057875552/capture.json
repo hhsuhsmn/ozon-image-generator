@@ -1,0 +1,98 @@
+{
+  "sku": "4057875552",
+  "product": "橄榄色毛圈小方巾套装",
+  "source_url": "https://www.ozon.ru/product/nabor-polotenets-mahrovyh-dlya-kuhni-dlya-ruk-dlya-litsa-30h30-6-sht-tsv-olivka-4057875552/",
+  "complete_visible_static_gallery": true,
+  "images": [
+    {
+      "position": 1,
+      "original_link": "https://ir.ozone.ru/s3/multimedia-1-f/wc50/20090591439.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-f/wc1000/20090591439.jpg",
+      "file": "01.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "ef5412d87a45f322b53184b516da320ab436485bd229af68efe8ffa5f9caba6c"
+    },
+    {
+      "position": 2,
+      "original_link": "https://ir.ozone.ru/s3/multimedia-1-q/wc50/11092686434.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-q/wc1000/11092686434.jpg",
+      "file": "02.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "cde662c5e60aaf84e14bf8b97c593c37485f57358a5705a356aa93e56af83612"
+    },
+    {
+      "position": 3,
+      "original_link": "https://ir.ozone.ru/s3/multimedia-1-a/wc50/11092693798.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-a/wc1000/11092693798.jpg",
+      "file": "03.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "4f91a9f7b14f2bb9b1457905add966b3ff38487a999d2e5cfbb896bfd5f31dd5"
+    },
+    {
+      "position": 4,
+      "original_link": "https://ir.ozone.ru/s3/multimedia-1-j/wc50/11092691071.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-j/wc1000/11092691071.jpg",
+      "file": "04.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "36909fccd0984b89619d2fc44885d53cd29241445fe599200b0db9dd475aff97"
+    },
+    {
+      "position": 5,
+      "original_link": "https://ir.ozone.ru/s3/multimedia-1-c/wc50/11092693944.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-c/wc1000/11092693944.jpg",
+      "file": "05.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "8cb9596fc493929a619105375ed401fa7d6a4599c5cf5505da4db9a796a344d1"
+    },
+    {
+      "position": 6,
+      "original_link": "https://ir.ozone.ru/s3/multimedia-1-8/wc50/11092690412.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-8/wc1000/11092690412.jpg",
+      "file": "06.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "6f8b5652062b10af364f92ce1a030d835a869141bd583c51a115ab86a1b5fdf7"
+    },
+    {
+      "position": 7,
+      "original_link": "https://ir.ozone.ru/s3/multimedia-1-j/wc50/11092700071.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-j/wc1000/11092700071.jpg",
+      "file": "07.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "e5cdecca94f3e5d728e9df1aca94f7f9262b0bb690e7b3f5309ac6d3506f8a1c"
+    },
+    {
+      "position": 8,
+      "original_link": "https://ir.ozone.ru/s3/multimedia-1-k/wc50/11092688912.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-k/wc1000/11092688912.jpg",
+      "file": "08.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "0c40715b5c8b475c8a12b7010a5bb58a845c9ef58f3d0f76b62ebf428c8a897f"
+    },
+    {
+      "position": 9,
+      "original_link": "https://ir.ozone.ru/s3/multimedia-1-3/wc50/11092688571.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-3/wc1000/11092688571.jpg",
+      "file": "09.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "dc9927e1eac557bf5c05c8c65f59308956262160309a0c1d5c01906af15780d8"
+    },
+    {
+      "position": 10,
+      "original_link": "https://ir.ozone.ru/s3/multimedia-1-h/wc50/11092692653.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-h/wc1000/11092692653.jpg",
+      "file": "10.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "5b2a9f74b73404b572e1e0c10e8cb1eee34ffa74dcd21fda0d5ebf3286150a31"
+    }
+  ]
+}

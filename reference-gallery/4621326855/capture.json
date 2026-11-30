@@ -1,0 +1,92 @@
+{
+  "sku": "4621326855",
+  "product": "樱桃香衣柜香包与干花",
+  "source_url": "https://www.ozon.ru/product/sashe-dlya-shkafa-s-aromatom-vishni-i-suhotsvet-4621326855/",
+  "complete_visible_static_gallery": true,
+  "images": [
+    {
+      "position": 1,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-k/wc50/21655665020.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-k/wc1000/21655665020.jpg",
+      "file": "01.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "77ec7437e8355b1b51418190907b187e8e92acbd4043c23e43bd1749db509498"
+    },
+    {
+      "position": 2,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-7/wc50/21618988747.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-7/wc1000/21618988747.jpg",
+      "file": "02.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "a0fd8449bb0aa0349bd340adab5481edc6b94b5d07948136a2900fd5238ebd9c"
+    },
+    {
+      "position": 3,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-j/wc50/20691322003.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-j/wc1000/20691322003.jpg",
+      "file": "03.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "fc6cf7623e8664348a624c1ceb96f138e5eca7f44fb6f638ede73f24fd60f540"
+    },
+    {
+      "position": 4,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-m/wc50/21619054354.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-m/wc1000/21619054354.jpg",
+      "file": "04.webp",
+      "width": 743,
+      "height": 1000,
+      "sha256": "1edd307f507bf3ba4fd48c3305366ec8e205cee53a08bd6e5a205ee128c29319"
+    },
+    {
+      "position": 5,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-8/wc50/21619041884.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-8/wc1000/21619041884.jpg",
+      "file": "05.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "36cde9b5b1d96ab854ecf22189840d3daed42777935829e7d0c57a9db84a6244"
+    },
+    {
+      "position": 6,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-6/wc50/21521149350.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-6/wc1000/21521149350.jpg",
+      "file": "06.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "6389559ce582f65439cc4917a88c94c4c985b6372023ea6f3567755fa60c661f"
+    },
+    {
+      "position": 7,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-b/wc50/21520975403.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-b/wc1000/21520975403.jpg",
+      "file": "07.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "69b2947e6ba62345c1f25d683c1288bd461edc264119d0a24221b6c52c7d25c8"
+    },
+    {
+      "position": 8,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-d/wc50/21521313841.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-d/wc1000/21521313841.jpg",
+      "file": "08.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "fedb5d57cb34e423e791aae13a0ac7ac40a49fd67108eaf1772522788ca105aa"
+    },
+    {
+      "position": 9,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-g/wc50/21520732084.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-g/wc1000/21520732084.jpg",
+      "file": "09.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "78149f88c0c5044ec06b10666b9e05ba1273fddf0ce9b9b94ceac41aa202d323"
+    }
+  ],
+  "original_sku": "4621325598",
+  "original_source_url": "https://www.ozon.ru/product/sashe-dlya-shkafa-s-aromatom-layma-i-suhotsvet-4621325598/",
+  "replacement_reason": "同类衣柜香包与干花，香型不同"
+}

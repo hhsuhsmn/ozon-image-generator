@@ -1,0 +1,98 @@
+{
+  "sku": "6058774631",
+  "product": "透明热收缩袋",
+  "source_url": "https://www.ozon.ru/product/prozrachnyypakety-termousadochnye-60x70-sm-50-sht-prozrachnyy-6058774631/",
+  "complete_visible_static_gallery": true,
+  "images": [
+    {
+      "position": 1,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-b/wc50/20928847187.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-b/wc1000/20928847187.jpg",
+      "file": "01.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "dc48876a47886c5dda9d07c7d9aff3f2a51b8c50731e95b08ee0d36daf8629be"
+    },
+    {
+      "position": 2,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-p/wc50/20928851125.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-p/wc1000/20928851125.jpg",
+      "file": "02.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "bd5711a1a196fec643f16d1c653795b878c20b5056b01340eea151fef5c53710"
+    },
+    {
+      "position": 3,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-4/wc50/20928850456.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-4/wc1000/20928850456.jpg",
+      "file": "03.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "854be931fcf9bd7c87caad6e53a0e5f7572097ded12d96d96b7515e58b696ce0"
+    },
+    {
+      "position": 4,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-p/wc50/20928844681.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-p/wc1000/20928844681.jpg",
+      "file": "04.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "486eba63bf758ea25b386427059c457064014bb94691b6d6db58e6f0115b022f"
+    },
+    {
+      "position": 5,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-a/wc50/20928843802.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-a/wc1000/20928843802.jpg",
+      "file": "05.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "4d5d5cca724e1ee36abd69688cc36bee7465375a190872419d955223363a94d8"
+    },
+    {
+      "position": 6,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-c/wc50/20928851688.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-c/wc1000/20928851688.jpg",
+      "file": "06.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "88e4dd621f2e303d508b922dc6d0d06811a23c7dd969153977cad57b519e73fc"
+    },
+    {
+      "position": 7,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-7/wc50/20928841099.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-7/wc1000/20928841099.jpg",
+      "file": "07.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "55b5da2a10f836d779d27d118a6a1f5663aac2e26bc281fbbfe3c68bb9f88ba2"
+    },
+    {
+      "position": 8,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-f/wc50/20928852087.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-f/wc1000/20928852087.jpg",
+      "file": "08.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "cae61e53419831cec8533c70cb0457011ba8962c5ccc2a6dc38ff70d970233e2"
+    },
+    {
+      "position": 9,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-q/wc50/20928847130.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-q/wc1000/20928847130.jpg",
+      "file": "09.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "cfd6e250f3f2f06b2cd943ba6280ffd6f80f3fe53b89fbdf1616b744cb6253bf"
+    },
+    {
+      "position": 10,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-p/wc50/20928842305.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-p/wc1000/20928842305.jpg",
+      "file": "10.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "8d6f27a8165498edcbf6388d667c63d9b9ba7355abf3922489adc064adb55427"
+    }
+  ]
+}

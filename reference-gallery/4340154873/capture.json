@@ -1,0 +1,89 @@
+{
+  "sku": "4340154873",
+  "product": "汽车内饰清洁软胶",
+  "source_url": "https://www.ozon.ru/product/gel-ochistitel-salona-avtomobilya-slaym-dlya-uborki-2-sht-4340154873/",
+  "complete_visible_static_gallery": true,
+  "images": [
+    {
+      "position": 1,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-l/wc50/11390509893.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-l/wc1000/11390509893.jpg",
+      "file": "01.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "0e219876a9bcd79fdec080f7cec5b1bd3d6bf4d4c0c875e9928110985d6f8d3e"
+    },
+    {
+      "position": 2,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-m/wc50/11383434814.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-m/wc1000/11383434814.jpg",
+      "file": "02.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "35ea429a1b67b6dee72bab2043fcbc260a6ffafc1701ab08261e06c39aae823a"
+    },
+    {
+      "position": 3,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-1/wc50/11383434145.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-1/wc1000/11383434145.jpg",
+      "file": "03.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "9d883862a260a1178b654ad83ae65e7a0dce503cefe852b29998ee691632ad9b"
+    },
+    {
+      "position": 4,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-s/wc50/11383432660.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-s/wc1000/11383432660.jpg",
+      "file": "04.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "4a351e779db0c82cb74042dcda57c508b7884884b9eef7e66461acb8d62d1ba6"
+    },
+    {
+      "position": 5,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-7/wc50/11383433251.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-7/wc1000/11383433251.jpg",
+      "file": "05.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "9edc27273a2861abfa98a0c9b9a158efc46f59cb72d554efa0b17e91425ec6a2"
+    },
+    {
+      "position": 6,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-g/wc50/11383434304.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-g/wc1000/11383434304.jpg",
+      "file": "06.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "e74363949135334844b8ca24248afdb41e25b2737b8ba8eba893dcce5b2a40d7"
+    },
+    {
+      "position": 7,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-u/wc50/11383435650.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-u/wc1000/11383435650.jpg",
+      "file": "07.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "de9ee94fa9ed512d286cbff8a3f401a30b4407fbe98621658728fd83d55e649b"
+    },
+    {
+      "position": 8,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-n/wc50/11383432727.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-n/wc1000/11383432727.jpg",
+      "file": "08.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "740d9e71ba4b8ff914dcb868e99e05a32ade1590d43d2e16d314382e8d83b9b2"
+    },
+    {
+      "position": 9,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-9/wc50/11383433433.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-9/wc1000/11383433433.jpg",
+      "file": "09.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "c68f624c9030f11a6d70ac24f42f6e03f0624adba3dd080e5f2bdff05a27d9ce"
+    }
+  ]
+}

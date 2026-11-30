@@ -1,0 +1,83 @@
+{
+  "sku": "2489643798",
+  "product": "带扎带烤箱烘烤袋",
+  "source_url": "https://www.ozon.ru/product/pakety-dlya-zapekaniya-v-duhovke-s-zavyazkami-zapekan-30-sht-30h40-bolshie-dlya-myasa-mikrovolnovki-2489643798/",
+  "complete_visible_static_gallery": true,
+  "images": [
+    {
+      "position": 1,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-a/wc50/21116521054.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-a/wc1000/21116521054.jpg",
+      "file": "01.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "c0da2a05e3b5985b922980c27a8e3c53e57e5f5bfe4f1eed5a8b5314e9d3e4e1"
+    },
+    {
+      "position": 2,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-o/wc50/11128131132.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-o/wc1000/11128131132.jpg",
+      "file": "02.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "0cbdb15753edb0bb153a53a85cfb591bbc9a49961fd23265d53f43887576870a"
+    },
+    {
+      "position": 3,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-j/wc50/11128126555.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-j/wc1000/11128126555.jpg",
+      "file": "03.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "d84172f77cde0c7c9e92e259de9c60120b924ef6d96dda7748f7d1d1d377d711"
+    },
+    {
+      "position": 4,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-3/wc50/11128129491.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-3/wc1000/11128129491.jpg",
+      "file": "04.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "0198221671aad62ce94174eac4d1f6e36555e4b193682daa2ee3b82f486aa20b"
+    },
+    {
+      "position": 5,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-a/wc50/7688222650.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-a/wc1000/7688222650.jpg",
+      "file": "05.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "b2d9c3fff15fbd81060ffa221bb76d55dc1156eb99b91820b9167caad4ca8d6e"
+    },
+    {
+      "position": 6,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-h/wc50/7688222585.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-h/wc1000/7688222585.jpg",
+      "file": "06.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "d77f373e6da99050ce53c808bc62bff7b4611e5479a9150a01c566722bb7376a"
+    },
+    {
+      "position": 7,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-9/wc50/7645945293.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-9/wc1000/7645945293.jpg",
+      "file": "07.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "8543340eaee61688032631bf97cb6bf12c315db173888f168b1c16d3d8e639a9"
+    },
+    {
+      "position": 8,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-o/wc50/9555650628.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-o/wc1000/9555650628.jpg",
+      "file": "08.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "4cc1ae5ae17c14ff74d977e44a9887831374877e6c5d1dade557c4de1df5c380"
+    }
+  ],
+  "original_sku": "6054875810",
+  "original_source_url": "https://www.ozon.ru/product/pakety-dlya-zapekaniya-v-duhovke-s-zavyazkami-30-sht-30sm-h-40sm-6054875810/",
+  "replacement_reason": "同用途、同尺寸和同件数，商品编号不同"
+}

@@ -1,0 +1,83 @@
+{
+  "sku": "2873383511",
+  "product": "无硅烘焙羊皮纸卷",
+  "source_url": "https://www.ozon.ru/product/bumaga-dlya-vypechki-bez-silikona-pergament-50-m-2873383511/",
+  "complete_visible_static_gallery": true,
+  "images": [
+    {
+      "position": 1,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-z/wc50/8843190767.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-z/wc1000/8843190767.jpg",
+      "file": "01.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "d646da2551e7b787a8037b3f0c047f5114eb5bb2a9c9816a2930ea3e6a33929f"
+    },
+    {
+      "position": 2,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-z/wc50/7226401679.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-z/wc1000/7226401679.jpg",
+      "file": "02.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "e0f0299a84014fe326544f75a890a743824d72e72b3993415ca9e29115165e29"
+    },
+    {
+      "position": 3,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-n/wc50/7226401667.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-n/wc1000/7226401667.jpg",
+      "file": "03.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "38cc6b363e244ff54cd98af9d4dad6184bd2cff6fbf4d0fcf508a61b596561de"
+    },
+    {
+      "position": 4,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-q/wc50/7226401706.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-q/wc1000/7226401706.jpg",
+      "file": "04.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "ec9bbd50148c982533f5f789d45bc7cf02c3dfa9fcd08ce60e48205cd45b189a"
+    },
+    {
+      "position": 5,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-u/wc50/7226401710.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-u/wc1000/7226401710.jpg",
+      "file": "05.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "dd510455858f5dc84c9a4bdf3bd4b703528867ef23367102707196c8b69b1069"
+    },
+    {
+      "position": 6,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-k/wc50/7226401700.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-k/wc1000/7226401700.jpg",
+      "file": "06.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "2b58d88e0d29965c1de93f91869e4214eb85cf4ebcbd0c4e7f3e77ea257ed76e"
+    },
+    {
+      "position": 7,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-b/wc50/7226401763.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-b/wc1000/7226401763.jpg",
+      "file": "07.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "67bc664bff16cd9309398b3894cbe50a2d12fb795e62c5c156ad908c1636db5c"
+    },
+    {
+      "position": 8,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-m/wc50/7226401810.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-m/wc1000/7226401810.jpg",
+      "file": "08.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "40eaefa43de04e40c9c82449ddad636ab87e98f04f572c2bf085c6a1080edb78"
+    }
+  ],
+  "original_sku": "5501039489",
+  "original_source_url": "https://www.ozon.ru/product/bumaga-pergament-dlya-vypechki-bez-silikona-50-m-1-rulon-29-sm-mnogorazovaya-antiprigarnaya-kraft-5501039489/",
+  "replacement_reason": "同类无硅烘焙纸卷、同卷长，未假设其他参数相同"
+}

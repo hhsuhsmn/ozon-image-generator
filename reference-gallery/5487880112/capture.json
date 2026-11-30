@@ -1,0 +1,98 @@
+{
+  "sku": "5487880112",
+  "product": "免泵、免吸尘器真空收纳袋",
+  "source_url": "https://www.ozon.ru/product/vakuumnye-pakety-dlya-hraneniya-bez-nasosa-i-pylesosa-obemnye-dlya-odeyal-i-podushek-5487880112/",
+  "complete_visible_static_gallery": true,
+  "images": [
+    {
+      "position": 1,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-q/wc50/20910635666.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-q/wc1000/20910635666.jpg",
+      "file": "01.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "cd5e325f95aec5c15b8a05cf4745e8aa5c94038ddcede4bf93b74b10e5efced9"
+    },
+    {
+      "position": 2,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-b/wc50/13938045131.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-b/wc1000/13938045131.jpg",
+      "file": "02.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "4d432dba3a05aff6f55c082a32a5342b4b8b460d4225b00813180db6e565301b"
+    },
+    {
+      "position": 3,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-q/wc50/14387858810.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-q/wc1000/14387858810.jpg",
+      "file": "03.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "b6a24a65d1a4101419f9b2d768130ba265d0c410edb1a6b305d0a48b297e5d73"
+    },
+    {
+      "position": 4,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-q/wc50/14387865830.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-q/wc1000/14387865830.jpg",
+      "file": "04.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "26289a0fd8f3203db44272d681b8b851b36799f0bbaecbf34dbcc20e1437aa63"
+    },
+    {
+      "position": 5,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-f/wc50/14387854227.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-f/wc1000/14387854227.jpg",
+      "file": "05.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "660115413bbf84714e27372ac6537c58805b75ef67e083bd3e77bb89dc22e6d6"
+    },
+    {
+      "position": 6,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-e/wc50/14387858654.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-e/wc1000/14387858654.jpg",
+      "file": "06.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "f1dca70b92826849164649e1104ddd60c192162bd21c6a3fdef0ce95fdd773e0"
+    },
+    {
+      "position": 7,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-x/wc50/14387867457.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-x/wc1000/14387867457.jpg",
+      "file": "07.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "8d8d5b4ffa7bd035431ba173139608ceaaacf8a52fcaacd7cb41053290230051"
+    },
+    {
+      "position": 8,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-k/wc50/14387854052.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-k/wc1000/14387854052.jpg",
+      "file": "08.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "30b7fbd947038a2dc99ceeffa547cec61d72a81a5fcc19acdb766f28d9fd7920"
+    },
+    {
+      "position": 9,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-c/wc50/14387851776.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-c/wc1000/14387851776.jpg",
+      "file": "09.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "8f96ccab1fafcb4fd508d198863c0a80dfa0e4c4f4b7dcabae27aa03d7362685"
+    },
+    {
+      "position": 10,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-9/wc50/14387859405.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-9/wc1000/14387859405.jpg",
+      "file": "10.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "2e8a05d449039b6bdac2c2e94dad920af1415165c8798590be5a312133c6a8fe"
+    }
+  ]
+}

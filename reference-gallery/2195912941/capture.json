@@ -1,0 +1,62 @@
+{
+  "sku": "2195912941",
+  "product": "可涂色圣诞树挂球套装",
+  "source_url": "https://www.ozon.ru/product/elochnye-shary-pod-raskrasku-nabor-4-shtuki-diametr-5-5-sm-novogodnie-podarki-dlya-detey-2195912941/",
+  "complete_visible_static_gallery": true,
+  "images": [
+    {
+      "position": 1,
+      "original_link": "https://ir.ozone.ru/s3/multimedia-1-6/wc50/20819496894.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-6/wc1000/20819496894.jpg",
+      "file": "01.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "34310e779db6fe9e8416a0e3f2a6d2a148a34776a38df2ed3682fa6ea130cdbc"
+    },
+    {
+      "position": 2,
+      "original_link": "https://ir.ozone.ru/s3/multimedia-1-j/wc50/8209516375.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-j/wc1000/8209516375.jpg",
+      "file": "02.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "733f0589036d77a0556d472698246188bd6245483ff66655f038d986a7d59014"
+    },
+    {
+      "position": 3,
+      "original_link": "https://ir.ozone.ru/s3/multimedia-1-a/wc50/8163994582.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-a/wc1000/8163994582.jpg",
+      "file": "03.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "1ff992a25a68007cbf382ca2fc0c8caaca828cace5875ead3e697a4f51ad8793"
+    },
+    {
+      "position": 4,
+      "original_link": "https://ir.ozone.ru/s3/multimedia-1-q/wc50/8147800502.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-q/wc1000/8147800502.jpg",
+      "file": "04.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "5af40776fedef82867469d4253e9b78ddea6599d1fae389516f5b9306c1e4009"
+    },
+    {
+      "position": 5,
+      "original_link": "https://ir.ozone.ru/s3/multimedia-1-5/wc50/8209516361.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-5/wc1000/8209516361.jpg",
+      "file": "05.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "29eb5e8bd5f0ec1ae012f19ad9fcfa4ad5c58b896e0f96530a8d36e423f7440c"
+    },
+    {
+      "position": 6,
+      "original_link": "https://ir.ozone.ru/s3/multimedia-1-a/wc50/8209516294.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-a/wc1000/8209516294.jpg",
+      "file": "06.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "4495fe8b25b632e683ce207526832d024dafea58abaebaeec891a982130b57a8"
+    }
+  ]
+}

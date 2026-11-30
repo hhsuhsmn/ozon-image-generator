@@ -1,0 +1,53 @@
+{
+  "sku": "2195918980",
+  "product": "圣诞树与礼物 DIY 小夜灯手工套装",
+  "source_url": "https://www.ozon.ru/product/nabor-dlya-tvorchestva-novogodniy-elochka-s-podarkami-16-sm-nochnik-svoimi-rukami-novogodnie-2195918980/",
+  "complete_visible_static_gallery": true,
+  "images": [
+    {
+      "position": 1,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-p/wc50/15321074317.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-p/wc1000/15321074317.jpg",
+      "file": "01.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "7b32923e246f38bf4b43ce362744feb4eb205a64532df60e9e4aa38e769f2ee5"
+    },
+    {
+      "position": 2,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-f/wc50/15321073767.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-f/wc1000/15321073767.jpg",
+      "file": "02.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "d507f4148864bfb57312745356e7ec27151d9c8e93b2024d5c28bf4bb9561390"
+    },
+    {
+      "position": 3,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-a/wc50/15321076930.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-a/wc1000/15321076930.jpg",
+      "file": "03.webp",
+      "width": 751,
+      "height": 1000,
+      "sha256": "21cd8ea490b6a2f2a9884a6723846478cbbc80c44c2022c7260c2eab1f73f2bb"
+    },
+    {
+      "position": 4,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-r/wc50/15321072519.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-r/wc1000/15321072519.jpg",
+      "file": "04.webp",
+      "width": 751,
+      "height": 1000,
+      "sha256": "00373c9648c1c6208c79936a90a46ab4907cbbcb1c349a0ec7b4319c10603435"
+    },
+    {
+      "position": 5,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-9/wc50/15321073797.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-9/wc1000/15321073797.jpg",
+      "file": "05.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "6461cdd4dcf5ceb0f1367d2e2372ad44e4198faf8bc4328a01eca7c1a7528b43"
+    }
+  ]
+}

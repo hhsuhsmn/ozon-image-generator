@@ -1,0 +1,44 @@
+{
+  "sku": "2195938472",
+  "product": "六合一桌游套装",
+  "source_url": "https://www.ozon.ru/product/nastolnye-igry-6-v-1-nastolnaya-igra-novogodniy-podarok-2027-2195938472/",
+  "complete_visible_static_gallery": true,
+  "images": [
+    {
+      "position": 1,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-k/wc50/21143764388.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-k/wc1000/21143764388.jpg",
+      "file": "01.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "5174ce814059142e9007a1b6408a746180242ac133aefad849f04a77afbb3760"
+    },
+    {
+      "position": 2,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-3/wc50/21143758719.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-3/wc1000/21143758719.jpg",
+      "file": "02.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "3f0145964379d62705c87635755878e8c7702b13a98fc1c408b872f9716c01a1"
+    },
+    {
+      "position": 3,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-v/wc50/21143762923.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-v/wc1000/21143762923.jpg",
+      "file": "03.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "6de6e9387ec5e2c3e059928e4f225f35df4e53c49db4d44697bf61055c1fdbfa"
+    },
+    {
+      "position": 4,
+      "original_link": "https://ir-20.ozone.ru/s3/multimedia-1-4/wc50/21143761276.jpg",
+      "downloaded_url": "https://ir-20.ozone.ru/s3/multimedia-1-4/wc1000/21143761276.jpg",
+      "file": "04.webp",
+      "width": 750,
+      "height": 1000,
+      "sha256": "b9088f33c68daa7a855aaca627074814ed88906013880182b7f241209e632513"
+    }
+  ]
+}
