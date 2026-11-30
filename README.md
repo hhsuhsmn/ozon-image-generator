@@ -2,12 +2,28 @@
 
 本地 Python 项目。读取已部署的 1688 采集器输出，按 SKU 生成俄语商品图，并保留事实、参考分析、套图规划、图片和质检记录。
 
-## 启动
+## 在 Windows PowerShell 启动
 
-1. 在 PyCharm 打开此目录，选择 Python 3.11 或以上。
-2. 在 PyCharm Terminal 安装依赖：`python -m pip install -r requirements.txt`。
-3. 运行 `app.py`，本地页面会在浏览器打开。也可手动打开 `http://127.0.0.1:8765/`。服务只监听本机，关闭 PyCharm 的运行进程即可停止。
-4. 左栏默认扫描 Windows 用户的 `Downloads`，自动更新列表。插件使用其他目录时，在「目录设置」填写实际地址。
+安装 Python 3.11 或以上。在文件资源管理器打开包含 `app.py` 和 `requirements.txt` 的项目目录，再在地址栏输入 `powershell` 并回车。
+
+首次运行时安装依赖。
+
+```powershell
+python --version
+python -m pip install -r requirements.txt
+```
+
+生成套图前，按下方 [API 配置](#api) 设置供应商。千问使用 `DASHSCOPE_API_KEY`。如果 Key 之前只填在 PyCharm 的运行配置里，可以把它填到项目的 `.env`，或设置为 Windows 用户环境变量后重新打开 PowerShell。
+
+每次启动时运行以下命令。
+
+```powershell
+python app.py
+```
+
+程序会尝试自动打开浏览器，也可以手动访问 [Ozon Agent 工作台](http://127.0.0.1:8765/)。使用期间保持 PowerShell 窗口打开，按 `Ctrl+C` 停止服务。服务只监听本机。
+
+左栏默认扫描 Windows 用户的 `Downloads`，自动更新列表。插件使用其他目录时，在「目录设置」填写实际地址。
 
 ## 生成套图
 
