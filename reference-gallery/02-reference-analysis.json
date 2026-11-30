@@ -1,0 +1,1079 @@
+{
+  "status": "analyzed",
+  "cases": [
+    {
+      "case": "2195912941",
+      "source": "https://www.ozon.ru/product/elochnye-shary-pod-raskrasku-nabor-4-shtuki-diametr-5-5-sm-novogodnie-podarki-dlya-detey-2195912941/",
+      "cards": [
+        {
+          "id": "ref-2195912941-01",
+          "file": "01.webp",
+          "role": "主视觉广告图（产品全景+使用场景）",
+          "subject_coverage": "完整产品套装：4个未上色球形挂饰、颜料、画笔、已上色范例；背景含圣诞树、礼物、灯光营造节日氛围",
+          "composition": "中心产品盒+前景颜料与完成品+两侧悬挂装饰球+顶部花环标题；对称式构图，焦点集中于包装盒",
+          "palette": "暖金/红/绿为主色调，辅以蓝白包装；高饱和度节日配色",
+          "russian_hierarchy": "主标题‘ЁЛОЧНЫЕ ШАРЫ’（大号黄蓝渐变立体字）→副标题‘НАБОР ДЛЯ ТВОРЧЕСТВА’（红带白字）→左下角尺寸‘5,5 см ДИАМЕТР’→右下角数量‘4 ШАРА В НАБОРЕ’",
+          "dimension_marking": "明确标注‘5,5 см ДИАМЕТР’（红色球形标签）",
+          "complements": "展示6种颜料罐、1支画笔、2个已上色成品挂饰（兔子、雪人），强化‘可创作性’"
+        },
+        {
+          "id": "ref-2195912941-02",
+          "file": "02.webp",
+          "role": "产品细节特写（纯组件展示）",
+          "subject_coverage": "仅4个未上色挂饰正面，无包装、无颜料；聚焦线稿图案（狐狸、兔子、圣诞老人、雪人）",
+          "composition": "四宫格平铺于蓝色背景，边缘虚化松枝；去干扰，突出图案设计",
+          "palette": "白底黑线稿 + 蓝色背景；极简对比色",
+          "russian_hierarchy": "底部黑条白字：‘• ШАР С НАНЕСЕНИЕМ, 4ШТ. 5,5СМ’（项目符号+规格）",
+          "dimension_marking": "标注‘5,5СМ’",
+          "complements": "无额外配件；强调‘4件套’与尺寸一致性"
+        },
+        {
+          "id": "ref-2195912941-03",
+          "file": "03.webp",
+          "role": "使用教程图解（步骤引导）",
+          "subject_coverage": "单个挂饰的3步操作流程（擦除线稿→上色→完成），角色为小马（非本套装角色，属品牌通用素材）",
+          "composition": "垂直三段式：上→中→下对应步骤1–3；右侧俄文说明+图标（纸巾、画笔、时钟）",
+          "palette": "浅绿松针背景 + 白挂饰 + 金色文字；柔和自然色调",
+          "russian_hierarchy": "编号1–3 + 俄语指令（如‘ПРОТРИТЕ ИГРУШКУ САЛФЕТКОЙ’）；无品牌或尺寸信息",
+          "dimension_marking": "未标注",
+          "complements": "使用非本产品角色（小马），暗示通用方法；补充操作逻辑而非实物"
+        },
+        {
+          "id": "ref-2195912941-04",
+          "file": "04.webp",
+          "role": "情感化场景图（亲子互动）",
+          "subject_coverage": "成人与儿童共同绘画挂饰；桌上摆放6色颜料；背景虚化圣诞树",
+          "composition": "人物居中偏右，产品在手部前景；暖光聚焦面部与挂饰，营造温馨感",
+          "palette": "红（帽/衣）+ 米白（毛衣）+ 木色桌 + 彩色颜料；生活化暖调",
+          "russian_hierarchy": "右上角深灰标签白字：‘УВЛЕКАТЕЛЬНОЕ ЗАНЯТИЕ’（吸引人的活动）",
+          "dimension_marking": "未标注",
+          "complements": "展示实际使用状态；强化‘家庭手工’定位；挂饰为已上色版（龙/圣诞老人）"
+        },
+        {
+          "id": "ref-2195912941-05",
+          "file": "05.webp",
+          "role": "包装强化图（礼品属性突出）",
+          "subject_coverage": "产品盒正面特写，含侧边卡通形象；背景松枝虚化",
+          "composition": "包装盒居中，略倾斜；顶部大字‘ПОДАРОЧНАЯ УПАКОВКА!’压盖画面",
+          "palette": "紫蓝渐变包装 + 亮彩灯饰边框 + 金色标题；突出‘礼物’感",
+          "russian_hierarchy": "顶部金色大字‘ПОДАРОЧНАЯ УПАКОВКА!’ → 盒面‘НОВОГОДНИЙ ШАР’ → 底部‘НАБОР ДЛЯ ТВОРЧЕСТВА’",
+          "dimension_marking": "未标注",
+          "complements": "侧边印有品牌IP猫角色与雪橇场景，增强童趣与品牌识别"
+        },
+        {
+          "id": "ref-2195912941-06",
+          "file": "06.webp",
+          "role": "成品效果展示（悬挂场景）",
+          "subject_coverage": "2个已上色挂饰（蓝兔持苹果、雪人抱树）悬于真实松枝，旁有传统红/金/星形挂饰",
+          "composition": "自然悬挂视角，前景清晰、背景虚化；突出成品融入真实圣诞树的效果",
+          "palette": "深绿松针 + 红/金传统饰物 + 白底彩绘挂饰；对比鲜明",
+          "russian_hierarchy": "左下角黑底金字：‘СОЗДАЙ КРАСОТУ СВОИМИ РУКАМИ!’（用双手创造美！）",
+          "dimension_marking": "未标注",
+          "complements": "通过与市售标准挂饰并置，暗示本产品可无缝融入现有装饰体系"
+        }
+      ],
+      "techniques": [
+        "多角度重复核心产品（未上色/上色/包装/悬挂）以强化认知",
+        "俄语层级标题差异化：主卖点（尺寸/数量）→情感价值（亲子/礼物）→行动号召（动手创造）",
+        "背景统一采用松枝虚化处理，维持节日语境连贯性",
+        "内容重复处理：相同4款线稿图案在01/02/05反复出现，确保产品识别一致性；03使用不同IP作教程，避免混淆但保留操作逻辑",
+        "尺寸标注仅出现在前两张（01/02），后续依赖视觉比例与上下文推断"
+      ]
+    },
+    {
+      "case": "2195918980",
+      "source": "https://www.ozon.ru/product/nabor-dlya-tvorchestva-novogodniy-elochka-s-podarkami-16-sm-nochnik-svoimi-rukami-novogodnie-2195918980/",
+      "cards": [
+        {
+          "id": "ref-2195918980-01",
+          "file": "01.webp",
+          "role": "主视觉宣传卡：突出成品效果与核心卖点",
+          "subject_coverage": "成品夜灯（圣诞树+穹顶+灯光+雪+礼物）及三大功能标签",
+          "composition": "中心对称构图，成品居中；左侧垂直排列三枚圆形图标+红底标签；顶部大标题+副标题横幅；背景虚化节日场景",
+          "palette": "金/银/红/绿为主，暖黄光点缀，高对比节日色系",
+          "russian_hierarchy": "НОВОГОДНИЙ НОЧНИК（主标题，3D金属字） > набор для творчества（副标题，丝带横幅） > СОБЕРИ САМ / ЯРКО СВЕТИТ / НОВОГОДНИЙ ДЕКОР（功能标签，层级递减）",
+          "dimension_marking": "未标注具体尺寸",
+          "complements": "通过图标与文字强调DIY、发光、装饰三大特性，建立产品价值认知"
+        },
+        {
+          "id": "ref-2195918980-02",
+          "file": "02.webp",
+          "role": "内容清单卡：详列套件全部组件",
+          "subject_coverage": "9类组件实物图（木片、底座、穹顶、人造雪、星饰、颜料、亮粉、胶带、木礼盒）",
+          "composition": "3×3网格布局，每项含圆形光晕框+红底俄文标签；顶部标题统领全局；背景延续节日氛围",
+          "palette": "同前，组件本身色彩丰富（黄/蓝/红/银/黑），统一用金色光晕强化统一感",
+          "russian_hierarchy": "ВСЁ НЕОБХОДИМОЕ В НАБОРЕ（主标题） > Не нужно ничего докупить（强调句） > 各组件标签（平级并列）",
+          "dimension_marking": "未标注尺寸",
+          "complements": "消除用户对材料缺失的疑虑，支撑‘无需额外购买’承诺；与01卡形成‘结果→过程’呼应"
+        },
+        {
+          "id": "ref-2195918980-03",
+          "file": "03.webp",
+          "role": "步骤指南卡：可视化组装流程",
+          "subject_coverage": "三步DIY流程图解（上色→组装夜灯→添加装饰）+ 成品特写 + 两大价值主张",
+          "composition": "左列三步竖向编号流程图（箭头引导）；右列成品放大图；底部双按钮式价值标签",
+          "palette": "延续金/红/绿主调；流程图中使用实际组件色彩（如颜料盘四色），增强真实感",
+          "russian_hierarchy": "СОБЕРИ НОЧНИК（主标题） > СВОИМИ РУКАМИ（副标题） > 1/2/3步骤标题 > РАЗВИВАЕТ ТВОРЧЕСКИЕ СПОСОБНОСТИ / ОТЛИЧНЫЙ ПОДАРОК（底部价值标签）",
+          "dimension_marking": "未标注尺寸",
+          "complements": "将抽象‘DIY’转化为可操作步骤，降低参与门槛；重复展示成品强化记忆；与02卡组件清单形成闭环"
+        },
+        {
+          "id": "ref-2195918980-04",
+          "file": "04.webp",
+          "role": "情感共鸣卡：人物使用场景与情感诉求",
+          "subject_coverage": "女孩双手捧成品夜灯的特写，聚焦喜悦表情与产品互动",
+          "composition": "人物居中偏左，产品居中偏右，形成视线交互；右侧手写体俄文文案；背景柔焦节日元素",
+          "palette": "暖调柔光（米白毛衣+金光），产品保持原色，营造温馨感",
+          "russian_hierarchy": "ПОДАРОК С ВОЛШЕБСТВОМ ВНУТРИ（主标题） > создай своими руками（行动号召） > Волшебные моменты начинаются дома（情感标语）",
+          "dimension_marking": "未标注尺寸",
+          "complements": "从功能转向情感价值，定位为‘有魔法的礼物’；承接03卡‘自己动手’，升华至‘共享时刻’；避免内容重复，转为人文视角"
+        },
+        {
+          "id": "ref-2195918980-05",
+          "file": "05.webp",
+          "role": "包装实物卡：呈现最终商品形态与品牌信息",
+          "subject_coverage": "产品外包装盒正面/侧面视图，含品牌（SIMA LAND, ШКОЛА ТАЛАНТОВ）、卖点标签、场景插画",
+          "composition": "包装盒居中立体展示；顶部大标题+横幅；侧面文字与插图补充信息；背景仍为节日布景",
+          "palette": "盒体以蓝白雪景为主，标题金红突出；与前四卡保持一致节日色系，但增加冷色调平衡",
+          "russian_hierarchy": "ОТКРОЙ МИР НОВОГОДНЕГО ВОЛШЕБСТВА（顶层口号） > НОВОГОДНИЙ НОЧНИК（产品名） > СВОИМИ РУКАМИ / ЧУДЕСНЫЙ СНЕГ / НАБОР ДЛЯ ТВОРЧЕСТВА（侧边/正面标签） > SIMA LAND / ШКОЛА ТАЛАНТОВ（品牌）",
+          "dimension_marking": "未标注物理尺寸，但通过透视可感知为标准零售盒（约15–20 cm高）",
+          "complements": "收束全序列，回归商业落地点；复现01/03成品图确保识别一致性；明确品牌归属，完成从‘体验’到‘购买’的转化闭环"
+        }
+      ],
+      "techniques": [
+        "标题层级使用3D金属字+丝带横幅强化节日感与权威性",
+        "组件/步骤采用圆形光晕框统一视觉节奏，提升信息可读性",
+        "重复成品图像（01/03/04/05）构建强品牌符号，避免用户认知断层",
+        "俄语标签严格按功能→情感→商业逻辑递进，符合本地化传播习惯",
+        "背景虚化节日元素贯穿始终，维持场景一致性而不干扰主体"
+      ]
+    },
+    {
+      "case": "2195938472",
+      "source": "https://www.ozon.ru/product/nastolnye-igry-6-v-1-nastolnaya-igra-novogodniy-podarok-2027-2195938472/",
+      "cards": [
+        {
+          "id": "ref-2195938472-01",
+          "file": "01.webp",
+          "role": "Primary hero shot: festive product launch banner with Santa, emphasizing holiday edition and core value proposition",
+          "subject_coverage": "Full product box + branding + key specs (6 games, 2+ players, 15 min, 7+ age)",
+          "composition": "Central box framed by Santa (left), gifts (right/bottom), snowflakes, and golden ribbons; symmetrical, high-contrast festive layout",
+          "palette": "Deep blue (background), red/gold (box & accents), white (snow/Santa), green (fir), with bright highlights",
+          "russian_hierarchy": "Набор игр Party BOX → Новогодняя серия → С новым годом! → Играй и объясняй → 6 игр в одной коробке",
+          "dimension_marking": "Not visible",
+          "complements": "Santa figure, gift boxes, ornaments, snow — all reinforce seasonal gifting context"
+        },
+        {
+          "id": "ref-2195938472-02",
+          "file": "02.webp",
+          "role": "Game breakdown card: visual catalog of the 6 included games with icons, titles, and mechanics",
+          "subject_coverage": "All 6 games shown as card stacks with distinct covers and Russian descriptions of gameplay",
+          "composition": "Box centered, 6 game panels arranged in two rows (3 each); decorative pine branches and lights frame top/bottom",
+          "palette": "Consistent with ref-01: blue background, gold banners, colorful game-card palettes (purple, teal, pink, etc.)",
+          "russian_hierarchy": "6 игр в одной коробке → [game titles] → brief mechanic phrases (e.g., 'Объясняйте слова и темы')",
+          "dimension_marking": "Not visible",
+          "complements": "Gift boxes and ornaments reused from ref-01 to maintain continuity; no new elements introduced"
+        },
+        {
+          "id": "ref-2195938472-03",
+          "file": "03.webp",
+          "role": "Technical specification card: focuses on physical dimensions and packaging clarity",
+          "subject_coverage": "Box front + side view with explicit size annotations; reiterates core info (6 games, 2+, 15 min)",
+          "composition": "Box angled to show depth; dimension arrows overlaid; right-side inset panel for size label; festive props at base",
+          "palette": "Same festive palette; dimension labels use gold/yellow for visibility against blue",
+          "russian_hierarchy": "Настольная игра Party BOX → Набор игр на объяснение слов → Размер коробки: 20×20×2 см",
+          "dimension_marking": "Explicit: 20 cm (height), 20 cm (width), 2 cm (depth) shown with arrows and labeled panel",
+          "complements": "Gift box and ornament reused; fir branches and string lights continue theme"
+        },
+        {
+          "id": "ref-2195938472-04",
+          "file": "04.webp",
+          "role": "Usage场景 card: shows real hands playing, demonstrating interaction and card variety",
+          "subject_coverage": "Box + scattered cards in play + 4 hands interacting; includes sample question card and game titles",
+          "composition": "Dynamic overhead view; box top-left, cards fanned across center, hands entering from edges; deep blue fabric background",
+          "palette": "Matches prior: rich blue fabric, gold accents, vibrant card colors; warm skin tones add realism",
+          "russian_hierarchy": "Party BOX → Набор игр на объяснение слов → [game titles on cards] → sample question text",
+          "dimension_marking": "Not visible",
+          "complements": "Realistic human interaction replaces Santa; maintains ornaments/snowflakes for thematic consistency"
+        }
+      ],
+      "techniques": [
+        "Festive visual continuity (snow, pine, gold, Santa motif) across all cards",
+        "Progressive information layering: hero → content breakdown → specs → usage",
+        "Repetition of core metadata (6 игр, от 2 игроков, от 15 минут, 7+) with varied placement for reinforcement",
+        "Use of gold banners/icons for hierarchy and scannability",
+        "Dimension annotation only in ref-03 where functional need arises"
+      ]
+    },
+    {
+      "case": "2489643798",
+      "source": "https://www.ozon.ru/product/pakety-dlya-zapekaniya-v-duhovke-s-zavyazkami-zapekan-30-sht-30h40-bolshie-dlya-myasa-mikrovolnovki-2489643798/\n替代案例 · 同用途、同尺寸和同件数，商品编号不同\n原参考：https://www.ozon.ru/product/pakety-dlya-zapekaniya-v-duhovke-s-zavyazkami-30-sht-30sm-h-40sm-6054875810/",
+      "cards": [
+        {
+          "id": "ref-2489643798-01",
+          "file": "01.webp",
+          "role": "主推卡：产品核心卖点与规格总览",
+          "subject_coverage": "产品名称、数量（30只）、尺寸（40×30 cm，12 μm）、适用场景（烤箱/微波炉/冷冻）、核心标语“ХВАТИТ НАДОЛОГО!”",
+          "composition": "顶部品牌标识+左上角官方店标+中央大标题+左侧黄色参数块+右侧手握袋装烤鸡图+底部四图标功能区",
+          "palette": "暖棕主调 + 黄色高亮块 + 红色行动按钮 + 白色文字",
+          "russian_hierarchy": "ПАКЕТЫ > ДЛЯ ЗАПЕКАНИЯ С ЗАВЯЗКАМИ > (规格) > (使用场景图标)",
+          "dimension_marking": "明确标注：Длина 40 см, Ширина 30 см, Толщина 12 мкм",
+          "complements": "通过‘30 шт’与底部四图标（烤箱/微波炉/≤230°C/冷冻）强化实用范围"
+        },
+        {
+          "id": "ref-2489643798-02",
+          "file": "02.webp",
+          "role": "价值主张卡：四大优势陈述",
+          "subject_coverage": "缩短烹饪时间、防污染、自汁烹饪、防串味",
+          "composition": "顶部标题‘ПРЕИМУЩЕСТВА’+深棕信息框列点+背景为烤箱中袋装鸡实拍图",
+          "palette": "深棕文本框 + 米白背景 + 食物金棕色调",
+          "russian_hierarchy": "ПРЕИМУЩЕСТВА > (四条动词短语，无层级嵌套)",
+          "dimension_marking": "未标注",
+          "complements": "承接ref-01-01的‘ХВАТИТ НАДОЛОГО!’，用具体益处解释‘为何足够好’；图像延续同一产品使用场景"
+        },
+        {
+          "id": "ref-2489643798-03",
+          "file": "03.webp",
+          "role": "操作指南卡：四步使用流程",
+          "subject_coverage": "开包→装入+系紧→入烤盘→扎孔烘烤",
+          "composition": "顶部标题+2×2网格编号步骤框+中央手握袋装鸡图贯穿四步",
+          "palette": "深棕步骤框 + 米白底 + 透明袋与金黄鸡肉形成视觉焦点",
+          "russian_hierarchy": "ИНСТРУКЦИЯ ПО ПРИМЕНЕНИЮ > (1–4编号步骤，平行结构)",
+          "dimension_marking": "未标注",
+          "complements": "将ref-01-02的抽象优势转化为可执行动作；图像复用但角度微调以适配步骤示意"
+        },
+        {
+          "id": "ref-2489643798-04",
+          "file": "04.webp",
+          "role": "延伸用途卡：冷冻保鲜应用",
+          "subject_coverage": "适用于冷冻食品（浆果），材料安全，耐-30°C",
+          "composition": "顶部标题+中心冻果袋图+左下角黑底双要点框",
+          "palette": "浅棕背景 + 透明袋+红蓝浆果色彩对比 + 黑色信息框",
+          "russian_hierarchy": "ИДЕАЛЬНО ПОДХОДИТ > ДЛЯ ЗАМОРОЗКИ ПРОДУКТОВ > (两点说明)",
+          "dimension_marking": "未标注",
+          "complements": "拓展产品使用边界至冷冻场景，补足ref-01-01中‘Морозилка’图标的具体证据；避免重复鸡肉图，改用浆果强化‘多用途’"
+        },
+        {
+          "id": "ref-2489643798-05",
+          "file": "05.webp",
+          "role": "信任背书卡：认证与合规文件",
+          "subject_coverage": "EAC符合性声明、生产者信息、注册号、有效期、安全温度范围（-14°C至+40°C）",
+          "composition": "顶部‘ТОВАР СЕРТИФИЦИРОВАН’+左右竖排大拇指图+中央证书扫描件+底部注释",
+          "palette": "灰白主调 + 蓝色印章 + 黑色正文",
+          "russian_hierarchy": "ТОВАР СЕРТИФИЦИРОВАН > (*Это гарантирует...) > (证书全文结构化字段)",
+          "dimension_marking": "未标注",
+          "complements": "回应潜在质量疑虑；与前四卡形成‘功能→优势→用法→扩展→可信’逻辑链；文本密集，无产品图"
+        },
+        {
+          "id": "ref-2489643798-06",
+          "file": "06.webp",
+          "role": "售后保障卡：客户支持与评价引导",
+          "subject_coverage": "问题分类（包装/物流/商品/支付）、不鼓励留负评、主动协助、请求仅评质量、五星提示",
+          "composition": "深红背景+顶部警告标题+四图标问题分类+中部白框劝导语+底部流程箭头+五星评级",
+          "palette": "深红主色 + 白/米白文字 + 黄色星标",
+          "russian_hierarchy": "УВАЖАЕМЫЙ ПОКУПАТЕЛЬ! > (四问题图标) > (劝导句) > (ZAKAZY→ВЫБЕРИТЕ→ВОПРОС) > (评价指令)",
+          "dimension_marking": "未标注",
+          "complements": "转换角色至服务端；承接ref-01-05的信任，转向售后体验管理；无产品图，纯服务信息"
+        },
+        {
+          "id": "ref-2489643798-07",
+          "file": "07.webp",
+          "role": "安全警示卡：四项禁止事项",
+          "subject_coverage": "禁用>220°C、禁明火接触、禁儿童触及、禁烧烤模式",
+          "composition": "绿色背景+中心感叹号轴线+四象限图文警示（手机控温/明火/儿童/烧烤架）",
+          "palette": "草绿背景 + 深绿警示框 + 红色感叹号 + 实拍危险场景",
+          "russian_hierarchy": "МЕРЫ ПРЕДОСТОРОЖНОСТИ: > (四条‘Не использовать/допускать/хранить’句式)",
+          "dimension_marking": "未标注",
+          "complements": "弥补ref-01-01中‘До 230°C’可能引发的误用风险；用强视觉符号强化记忆；与ref-01-03操作形成‘怎么做’与‘不能做’互补"
+        },
+        {
+          "id": "ref-2489643798-08",
+          "file": "08.webp",
+          "role": "效果展示卡：多品类烹饪成果集",
+          "subject_coverage": "禽类、蔬菜、肉类、鱼类四类菜肴成品图",
+          "composition": "顶部标题+2×2菜品拼图（每图带标签气泡）+统一浅绿底",
+          "palette": "浅绿背景 + 彩色食物高清图 + 深绿标签气泡",
+          "russian_hierarchy": "ПОДХОДИТ ДЛЯ ПРИГОТОВЛЕНИЯ: > (四菜品标签：Блюда из птицы/овощей/мяса/рыбы)",
+          "dimension_marking": "未标注",
+          "complements": "收束全序列：以结果反推产品有效性；呼应ref-01-04的‘多用途’与ref-01-02的‘自汁烹饪’；图像全新，无重复主体，强化多样性"
+        }
+      ],
+      "techniques": [
+        "分阶段信息递进：从规格→优势→操作→扩展→信任→服务→安全→成果",
+        "图像复用控制：仅在ref-01-01/02/03复用同一只烤鸡图（角度/背景微调），其余卡片采用新场景图避免疲劳",
+        "色彩分区策略：暖棕（功能）、深红（服务）、草绿（安全）、浅绿（成果）形成语义色块区分",
+        "俄语标题层级压缩：主标题大字突出，次级信息缩进或置于色块内，保持移动端可读性",
+        "重复内容差异化处理：如‘冷冻适用’在ref-01-01以图标示意，ref-01-04以实图+参数详述，ref-01-08以成果间接印证"
+      ]
+    },
+    {
+      "case": "2873383511",
+      "source": "https://www.ozon.ru/product/bumaga-dlya-vypechki-bez-silikona-pergament-50-m-2873383511/\n替代案例 · 同类无硅烘焙纸卷、同卷长，未假设其他参数相同\n原参考：https://www.ozon.ru/product/bumaga-pergament-dlya-vypechki-bez-silikona-50-m-1-rulon-29-sm-mnogorazovaya-antiprigarnaya-kraft-5501039489/",
+      "cards": [
+        {
+          "id": "ref-2873383511-01",
+          "file": "01.webp",
+          "role": "主规格卡：核心参数与品牌认证",
+          "subject_coverage": "产品基础物理属性（长宽厚/克重）与无硅酮声明",
+          "composition": "左文右图：左侧竖排关键参数，右侧卷状纸张实物+散粉背景；顶部品牌背书，底部Slogan与认证标识",
+          "palette": "米棕（纸）、灰白（背景）、黑金（文字/图标）",
+          "russian_hierarchy": "БУМАГА ДЛЯ ВЫПЕЧКИ > без силикона > длина/ширина/плотность/толщина",
+          "dimension_marking": "50 м × 38 см × 55 мкм, 45 г/м²",
+          "complements": "散粉视觉强化‘无硅酮’与‘洁净’概念"
+        },
+        {
+          "id": "ref-2873383511-02",
+          "file": "02.webp",
+          "role": "材质与安全特性卡",
+          "subject_coverage": "原料构成、环保性、耐温性、安全性",
+          "composition": "左图右文：左侧展开纸卷，右侧五项带图标说明；顶部统一背书，底部品牌Logo",
+          "palette": "同上，图标线框为金色边框",
+          "russian_hierarchy": "100% органическая целлюлоза > Без силикона... > Биоразлагаемая... > 180°C > Безопасная...",
+          "dimension_marking": "未标注尺寸",
+          "complements": "补充ref-01-01中‘无硅酮’的技术依据与健康承诺"
+        },
+        {
+          "id": "ref-2873383511-03",
+          "file": "03.webp",
+          "role": "烹饪功能卡（烤盘应用）",
+          "subject_coverage": "直接烘烤场景：均匀受热、油脂兼容、防粘、透气透汽",
+          "composition": "上部四图标+文字说明，下部烤鱼实拍图；角落番茄/罗勒点缀",
+          "palette": "食物红绿+纸张米棕+金属烤盘灰黑",
+          "russian_hierarchy": "Равномерный нагрев > Вытекание с маслом и жиром > Жир и влага не проникнут > Антипригарный эффект > Пропускает воздух...",
+          "dimension_marking": "未标注尺寸",
+          "complements": "将抽象性能转化为具体烹饪结果，衔接前两张技术卡与后续使用场景"
+        },
+        {
+          "id": "ref-2873383511-04",
+          "file": "04.webp",
+          "role": "用户定位与使用便利性卡",
+          "subject_coverage": "适用人群（专业/家庭）、尺寸适配、免洗、省时、通用性",
+          "composition": "左图右列：左侧披萨实拍+纸卷一角，右侧六项竖排要点；顶部统一背书",
+          "palette": "披萨红白绿 + 纸张米棕 + 黑框托盘",
+          "russian_hierarchy": "Для профессиональных поваров > Для домашних кулинаров > Ширина по размеру противня > Не надо мыть посуду > Экономит ваше время > Универсальное применение",
+          "dimension_marking": "隐含‘匹配烤盘尺寸’，未标具体数值",
+          "complements": "从‘能做什么’转向‘谁用/多方便’，强化购买动机"
+        },
+        {
+          "id": "ref-2873383511-05",
+          "file": "05.webp",
+          "role": "多设备适用性卡",
+          "subject_coverage": "六大加热设备兼容性（微波/多锅/煎锅/蒸锅/烤箱/电 grill）",
+          "composition": "左列烹饪方式列表 + 右侧铸铁锅鸡翅实拍；上下绿叶装饰",
+          "palette": "焦糖色食物 + 铸铁黑 + 纸张米棕 + 绿叶",
+          "russian_hierarchy": "УПРОЩАЕТ приготовление > Можно готовить: в микроволновке, в мультиварке, на сковороде, в пароварке, в духовке, на электрогриле",
+          "dimension_marking": "未标注尺寸",
+          "complements": "扩展使用边界，回应潜在疑问‘是否仅限烤箱’；重复‘简化烹饪’主题但细化场景"
+        },
+        {
+          "id": "ref-2873383511-06",
+          "file": "06.webp",
+          "role": "食品分类适用卡（烘焙/甜点）",
+          "subject_coverage": "适用于蔬菜、鱼、肉、甜点四类食品的模具衬垫",
+          "composition": "顶部标题+四图标横向排列，中部 muffin 纸杯实拍；蓝莓点缀",
+          "palette": "蓝莓蓝 + 纸杯米棕 + 麦片褐 + 白底",
+          "russian_hierarchy": "ГОТОВИТ с пользой > овощи, рыбу, мясо, десерты",
+          "dimension_marking": "未标注尺寸",
+          "complements": "聚焦烘焙场景，与ref-01-04‘通用性’形成子集呼应，避免重复而深化品类"
+        },
+        {
+          "id": "ref-2873383511-07",
+          "file": "07.webp",
+          "role": "多功能延伸卡（非烹饪用途）",
+          "subject_coverage": "五种非烘烤用途：面团处理、装饰、包装、保鲜、冷冻",
+          "composition": "左列五项带强调副词（ПРОСТО/ПРИЯТНО/ЛЕГКО...），右下角炸物实拍+薄荷叶",
+          "palette": "炸物金黄 + 纸张米棕 + 薄荷绿",
+          "russian_hierarchy": "ПОМОГАЕТ в быту > ПРОСТО работать с тестом > ПРИЯТНО декорировать блюда > ЛЕГКО упаковывать... > ДОЛЬШЕ хранить... > УДОБНО замораживать...",
+          "dimension_marking": "未标注尺寸",
+          "complements": "突破‘烘焙纸’认知局限，拓展至厨房日常，提升产品价值感；与前卡无内容重复"
+        },
+        {
+          "id": "ref-2873383511-08",
+          "file": "08.webp",
+          "role": "创意用途汇总卡",
+          "subject_coverage": "六种非常规创意应用：包香草、做果丹皮、分装坚果、卷沙拉、艺术创作、做烘焙模具",
+          "composition": "2×3网格图+文字标签；左上箭头引导，右下品牌Logo",
+          "palette": "多色食材（绿/棕/红/黄）+ 米棕纸 + 灰白底",
+          "russian_hierarchy": "Сушить зелень > Готовить пастилу > Измельчать орехи и печенье > Заворачивать роллы > Использовать для творчества > Делать формы для выпечки",
+          "dimension_marking": "未标注尺寸",
+          "complements": "收尾强化‘不止于烘焙’，以视觉密集信息激发用户联想；内容独立，无与前卡重复项"
+        }
+      ],
+      "techniques": [
+        "分层递进式叙事：从参数→材质→功能→用户→设备→食品→生活→创意",
+        "统一视觉母版：顶部‘官方商店’标识+底部品牌Logo确保序列连贯性",
+        "图标化语言：每卡使用定制线框图标辅助文本，降低阅读负荷",
+        "实拍锚定可信度：每卡均含真实使用场景照片，避免纯图文空洞",
+        "关键词重复策略：‘без силикона’‘универсальное’‘помогает’等核心词在不同语境复现以强化记忆"
+      ]
+    },
+    {
+      "case": "4057875552",
+      "source": "https://www.ozon.ru/product/nabor-polotenets-mahrovyh-dlya-kuhni-dlya-ruk-dlya-litsa-30h30-6-sht-tsv-olivka-4057875552/",
+      "cards": [
+        {
+          "id": "ref-4057875552-01",
+          "file": "01.webp",
+          "role": "主标题卡：产品定位与核心卖点总览",
+          "subject_coverage": "6件装、强吸水性、去污力、易清洗、无残留",
+          "composition": "顶部橙色标题条+左侧三点功能标签+右侧数量徽章+中央堆叠毛巾实物图+底部双图标说明",
+          "palette": "橙棕主调（标题/标签）、白/粉/紫/绿毛巾配色、大理石灰背景",
+          "russian_hierarchy": "СПЕЦИАЛЬНАЯ ТРЯПКА ДЛЯ ПЛИТЫ > 6 ШТ > Хорошая впитываемость / Убирает пыль / Легко очищается",
+          "dimension_marking": "未标注尺寸",
+          "complements": "‘ГАРАНТИЯ ОРИГИНАЛА’徽章强化可信度；左下角演示手部擦拭灶台场景"
+        },
+        {
+          "id": "ref-4057875552-02",
+          "file": "02.webp",
+          "role": "功能验证卡：具象化清洁能力",
+          "subject_coverage": "对粉尘+油渍+水渍三类常见污渍的清除效果",
+          "composition": "顶部大标题+三并列实拍小图（每图含标签）+前景手握花布巾特写",
+          "palette": "统一暖橙标题栏，三图保持相同大理石台面背景，突出污渍与洁净对比",
+          "russian_hierarchy": "СПРАВЛЯЕТСЯ С ЛЮБЫМ ВИДОМ ЗАГРЯЗНЕНИЙ > ПЫЛЬ И ГРЯЗЬ / ЖИР / ВОДА",
+          "dimension_marking": "未标注尺寸",
+          "complements": "通过并列对比增强说服力；前景手部动作引导用户代入使用场景"
+        },
+        {
+          "id": "ref-4057875552-03",
+          "file": "03.webp",
+          "role": "价值强化卡：无化学剂清洁与耐用性",
+          "subject_coverage": "单次清洁力、无漂白剂/染料、不掉毛、不遗留绒屑",
+          "composition": "顶部大标题+左侧三竖排功能标签+右下角滚筒粘毛器演示图+右侧堆叠毛巾",
+          "palette": "延续橙棕标签+白底背景，滚筒图中米白/绿叶纹样呼应主产品",
+          "russian_hierarchy": "МАКСИМУМ ЧИСТОТЫ БЕЗ ХИМИИ > Чистота в одно касание / Без разводов и царапин / Не впитывает запахи / Не оставляет ворсинок",
+          "dimension_marking": "未标注尺寸",
+          "complements": "引入‘滚筒粘毛器’作为第三方佐证工具，间接证明‘不掉毛’特性"
+        },
+        {
+          "id": "ref-4057875552-04",
+          "file": "04.webp",
+          "role": "规格明确卡：尺寸与边缘工艺",
+          "subject_coverage": "30×30 cm标准尺寸、可靠锁边防脱线",
+          "composition": "顶部尺寸大字+对角线标尺线+主图展开毛巾+左下/右下小图展示不同花色+右上插图强调锁边",
+          "palette": "浅灰背景突出尺寸标注；花色分布均衡（粉/紫/绿）",
+          "russian_hierarchy": "30 X 30 CM УДОБНЫЙ РАЗМЕР > НАДЕЖНЫЙ КРАЙ Защита от осыпания",
+          "dimension_marking": "明确标注‘30 см’×‘30 см’对角线尺寸",
+          "complements": "插图特写边缘缝线工艺，将抽象‘可靠’转化为可视细节"
+        },
+        {
+          "id": "ref-4057875552-05",
+          "file": "05.webp",
+          "role": "性能可视化卡：吸水能力量化表达",
+          "subject_coverage": "高吸水性（自重8倍水量）",
+          "composition": "顶部标题+中部文字说明+主体双手拧干湿巾水流特写",
+          "palette": "纯白背景聚焦水流动态；深绿湿巾与透明水形成高对比",
+          "russian_hierarchy": "МГНОВЕННОЕ ВПИТЫВАНИЕ > ПОГЛОЩАЮТ ВЛАГУ В 8 РАЗ БОЛЬШЕ СВОЕГО ВЕСА",
+          "dimension_marking": "未标注尺寸",
+          "complements": "用‘8倍自重’量化抽象性能；水流飞溅强化即时感与力量感"
+        },
+        {
+          "id": "ref-4057875552-06",
+          "file": "06.webp",
+          "role": "材质背书卡：成分与克重参数",
+          "subject_coverage": "100%微纤维、260 g/m²克重",
+          "composition": "顶部大字标题+副标题参数+全幅微纤维纹理特写",
+          "palette": "浅米+橄榄绿纹理占据画面，文字橙棕配色保持统一",
+          "russian_hierarchy": "100% МИКРОФИБРА > ПРОЧНАЯ: ПЛОТНОСТЬ 260 ГР/М²",
+          "dimension_marking": "未标注尺寸",
+          "complements": "微观纤维结构图像建立专业信任感；‘прочная’（坚固）一词提升品质联想"
+        },
+        {
+          "id": "ref-4057875552-07",
+          "file": "07.webp",
+          "role": "情感转化卡：赠礼场景与家庭价值",
+          "subject_coverage": "替代旧抹布/毛巾、实用家居赠礼",
+          "composition": "顶部‘ВОТ ЭТО ПОДАРОК’标题+左侧文案+右侧女性微笑肖像+前景堆叠产品",
+          "palette": "暖米色毛衣+木质桌面营造温馨家居感；产品花色与前卡一致",
+          "russian_hierarchy": "ВОТ ЭТО ПОДАРОК > ЗАМЕНЯТ СОТНИ ОДНОРАЗОВЫХ ТРЯПОК И ПОЛОТЕНЕЦТО > что действительно нужно каждому дому!",
+          "dimension_marking": "未标注尺寸",
+          "complements": "人物出镜增强亲和力；‘подарок’定位拓展使用场景至社交馈赠"
+        },
+        {
+          "id": "ref-4057875552-08",
+          "file": "08.webp",
+          "role": "售后保障卡：长期耐用与护理指南",
+          "subject_coverage": "多年使用寿命、可机洗（≤40°C）、不变形、不缩水、快干",
+          "composition": "顶部标语+洗衣机实景图+右侧三竖排特性标签",
+          "palette": "银灰洗衣机+橙棕标签+花布巾点缀，维持品牌视觉连贯",
+          "russian_hierarchy": "СЛУЖАТ ГОДАМИ — СТИРАЙ И ИСПОЛЬЗУЙ СНОВА! > СТИРКА ВРУЧНУЮ ИЛИ В МАШИНКЕ (ДО 40°C) > Не линяют и не теряют форму / Не осыпаются / Быстро сохнут",
+          "dimension_marking": "未标注尺寸",
+          "complements": "真实家电场景降低用户决策门槛；‘до 40°C’提供明确操作指引"
+        },
+        {
+          "id": "ref-4057875552-09",
+          "file": "09.webp",
+          "role": "usage-scenario showcase",
+          "subject_coverage": "four domestic contexts: kitchen/bathroom, pet care, glass/mirrors, car interior",
+          "composition": "2×2 grid of square photo panels with orange-brown labels below each; top headline in large sans-serif Cyrillic; floral towel visible on right edge as framing element",
+          "palette": "warm orange-brown labels, neutral/realistic photo tones, soft pink floral accent",
+          "russian_hierarchy": "Headline > panel labels (bold, all caps) > implied product name (absent)",
+          "dimension_marking": "not visible",
+          "complements": "visual demonstration of multi-surface utility; reinforces versatility claim from earlier cards"
+        },
+        {
+          "id": "ref-4057875552-10",
+          "file": "10.webp",
+          "role": "functional benefit reinforcement",
+          "subject_coverage": "four performance claims: stain removal, no linting, oil absorption, wet/dry usability",
+          "composition": "2×2 grid of square panels with orange-brown labels; each shows hands interacting with cloth and surface; consistent label styling",
+          "palette": "same warm orange-brown labels; varied cloth patterns (floral, green leaf); clean white background",
+          "russian_hierarchy": "Panel labels (bold, all caps) > sub-labels (smaller, sentence case)",
+          "dimension_marking": "not visible",
+          "complements": "adds material behavior details (absorbency, no lint, reusability) not shown in prior usage scenes; avoids image repetition by focusing on action close-ups"
+        }
+      ],
+      "techniques": [
+        "分层递进式信息架构：从功能→效果→材质→规格→情感→售后，构建完整信任链",
+        "重复元素强化记忆：同款花色毛巾在8张卡中出现7次，建立强视觉锚点",
+        "数据具象化：‘6 шт’, ‘30×30 см’, ‘8 раз’, ‘260 г/м²’等数字提升可信度",
+        "对比与演示结合：污渍前后、拧水动态、滚筒测试等增强说服力",
+        "俄语层级标题系统：主标题>副标题>要点标签，符合本地阅读习惯",
+        "grid-based visual storytelling",
+        "consistent label styling for brand coherence",
+        "contextual framing (e.g., towel edge) to imply product presence",
+        "progressive disclosure: usage → performance"
+      ]
+    },
+    {
+      "case": "4340154873",
+      "source": "https://www.ozon.ru/product/gel-ochistitel-salona-avtomobilya-slaym-dlya-uborki-2-sht-4340154873/",
+      "cards": [
+        {
+          "id": "ref-4340154873-01",
+          "file": "01.webp",
+          "role": "主推卖点卡：强调产品核心功能与规格（2件装，70g，不粘手，无残留）",
+          "subject_coverage": "汽车中控台清洁场景为主，覆盖多用途、易清理、安全特性",
+          "composition": "中心手持蓝色凝胶抓取碎屑，背景为红黑内饰车舱；信息模块呈放射状环绕主体",
+          "palette": "高对比蓝（产品）+红黑（车内饰）+白蓝信息框；视觉冲击强",
+          "russian_hierarchy": "СЛАЙМ → ДЛЯ ОЧИСТКИ → ТРУДНОДОСТУПНЫХ МЕСТ → 功能标签（5个）",
+          "dimension_marking": "明确标注“2 ШТ”和“ВЕС 70 ГР”",
+          "complements": "通过箭头连接各功能点，强化‘多用途’逻辑链"
+        },
+        {
+          "id": "ref-4340154873-02",
+          "file": "02.webp",
+          "role": "场景延伸卡：突出办公/电竞环境适用性与安全性",
+          "subject_coverage": "键盘清洁特写，延伸至皮肤安全与高效清洁",
+          "composition": "前景手压凝胶于白色键盘，背景虚化电竞房；双标签底部并列",
+          "palette": "蓝凝胶 + 白键盘 + 紫蓝霓虹背景；科技感冷色调",
+          "russian_hierarchy": "ЭФФЕКТИВНЫЙ → без липкости и разводов → 底部双标签（安全/高效）",
+          "dimension_marking": "未标具体克重或数量",
+          "complements": "补充‘无粘性无水痕’与‘皮肤安全’，承接前卡‘不粘手’但深化使用信心"
+        },
+        {
+          "id": "ref-4340154873-03",
+          "file": "03.webp",
+          "role": "功能汇总卡：系统化罗列产品属性与多场景应用示例",
+          "subject_coverage": "全面覆盖汽车/电子设备清洁（键盘、出风口、面板、镜头）",
+          "composition": "左文右图：左侧4图标+文字说明；右侧主图+4小图拼贴；底部4功能图标",
+          "palette": "蓝凝胶 + 银灰车内饰 + 白底信息区；清晰结构化配色",
+          "russian_hierarchy": "ЧИСТЯЩИЙ ГЕЛЬ → для автомобиля и техники → 四类应用（КЛАВИАТУРА等）→ 底部四特性",
+          "dimension_marking": "明确标注“70 грамм”",
+          "complements": "整合前两卡信息，首次出现‘收集灰尘、碎屑、毛发’‘宜人香气’等新细节；重复‘不残留’但换表述"
+        },
+        {
+          "id": "ref-4340154873-04",
+          "file": "04.webp",
+          "role": "生活场景拓展卡：窗槽清洁，强调缝隙去污能力",
+          "subject_coverage": "窗户滑轨积尘场景，突出‘边角缝隙’清洁力",
+          "composition": "手握凝胶从窗槽提拉，碎屑附着；顶部大标题+底部功能条",
+          "palette": "蓝凝胶 + 白窗框 + 绿植背景；自然光感清新调",
+          "russian_hierarchy": "УБЕРЕТ СОП → из труднодоступных мест → В ОКОННЫХ ЩЕЛЯХ",
+          "dimension_marking": "未标尺寸",
+          "complements": "新增‘收集灰尘和霉菌’表述；将‘ труднодоступных мест’具象化为窗缝，避免重复车场景"
+        },
+        {
+          "id": "ref-4340154873-05",
+          "file": "05.webp",
+          "role": "体验强化卡：强调即时可用性与操作便捷性",
+          "subject_coverage": "行车中空调出风口清洁，突出‘秒级上手’",
+          "composition": "驾驶视角+手部特写清洁出风口；左下角蓝框强调核心承诺",
+          "palette": "蓝凝胶 + 黑仪表台 + 蓝天公路背景；开阔明亮",
+          "russian_hierarchy": "УДОБНЫЙ В ИСПОЛЬЗОВАНИИ → с первых секунд → 左下勾选式声明",
+          "dimension_marking": "未标尺寸",
+          "complements": "重复‘不粘手、无残留’但置于‘便利性’框架下；用‘с первых секунд’强化易用印象"
+        },
+        {
+          "id": "ref-4340154873-06",
+          "file": "06.webp",
+          "role": "跨界通用性卡：家庭与办公遥控器清洁，扩展用户群",
+          "subject_coverage": "遥控器按键缝隙清洁，覆盖家居/办公双场景",
+          "composition": "手覆凝胶于遥控器键区；顶部主标+底部双场景图标",
+          "palette": "蓝凝胶 + 黑遥控器 + 浅灰家居背景；中性专业感",
+          "russian_hierarchy": "УНИВЕРСАЛЬНЫЙ → Очистит самые сложные поверхности → ДЛЯ автомобиля / офиса",
+          "dimension_marking": "未标尺寸",
+          "complements": "首次明确‘автомобиля’与‘офиса’并列；‘最复杂表面’提升产品能力阈值"
+        },
+        {
+          "id": "ref-4340154873-07",
+          "file": "07.webp",
+          "role": "效果验证卡：特写展示凝胶深入出风口的物理过程",
+          "subject_coverage": "空调出风口格栅深度清洁动态过程",
+          "composition": "极近景：凝胶伸入格栅缝隙，碎屑被裹挟；底部英文标语",
+          "palette": "透亮蓝凝胶 + 黑塑料件；高光质感突出延展性",
+          "russian_hierarchy": "未含俄语主标题；仅底部英文 'NO STUBBORN DUST LEFT BEHIND'",
+          "dimension_marking": "未标尺寸",
+          "complements": "以视觉证据替代文字说明；‘NO STUBBORN DUST’强化前卡‘无顽固残留’主张；无俄语层级，属视觉收尾"
+        },
+        {
+          "id": "ref-4340154873-08",
+          "file": "08.webp",
+          "role": "材质质感卡：纯产品延展性展示，脱离具体场景",
+          "subject_coverage": "凝胶拉伸流变特性特写，聚焦产品本体物理性能",
+          "composition": "手拉伸凝胶跨越键盘键帽间隙；背景虚化木质桌面",
+          "palette": "高透明蓝+白光反射；突出黏弹性与洁净感",
+          "russian_hierarchy": "无俄语文字",
+          "dimension_marking": "未标尺寸",
+          "complements": "剥离应用场景，回归材料本质；通过‘拉丝’视觉强化‘不残留’可信度；作为序列终帧强化记忆点"
+        },
+        {
+          "id": "ref-4340154873-09",
+          "file": "09.webp",
+          "role": "product-in-context demonstration shot",
+          "subject_coverage": "product packaging + applied gel in car interior (center console)",
+          "composition": "diagonal split: left = upright product pouch, right = translucent blue gel blob adhered to AC vent; dashboard and steering wheel in background",
+          "palette": "vibrant cyan/blue (gel), bright multicolor (packaging: red/yellow/green/white), black/silver (car interior)",
+          "russian_hierarchy": "模型未标记",
+          "dimension_marking": "模型未标记",
+          "complements": "shows real-world usage (vent cleaning), reinforces '吸附! 吸收!' claim via visual placement on vent"
+        }
+      ],
+      "techniques": [
+        "场景轮替法：车→电竞→窗→遥控器→出风口特写→纯材质，避免视觉疲劳",
+        "信息分层递进：首卡核心参数→中段功能扩展→后段效果验证与质感升华",
+        "关键卖点重复但语境转换：如‘不粘手/无残留’出现在4张卡中，分别绑定‘安全’‘便利’‘通用’‘效果’",
+        "图文耦合箭头引导：卡1使用箭头建立功能与场景关联，增强逻辑连贯性",
+        "俄英混用策略：前7卡俄语主导，卡7转英文标语制造视觉停顿与国际感",
+        "contextual staging",
+        "before/after implication via usage scene",
+        "color contrast (bright product vs. dark interior)"
+      ]
+    },
+    {
+      "case": "4621326855",
+      "source": "https://www.ozon.ru/product/sashe-dlya-shkafa-s-aromatom-vishni-i-suhotsvet-4621326855/\n替代案例 · 同类衣柜香包与干花，香型不同\n原参考：https://www.ozon.ru/product/sashe-dlya-shkafa-s-aromatom-layma-i-suhotsvet-4621325598/",
+      "cards": [
+        {
+          "id": "ref-4621326855-01",
+          "file": "01.webp",
+          "role": "主视觉封面：品牌名+产品名+核心卖点（无喷雾）",
+          "subject_coverage": "产品实物+衣橱场景+香水瓶+樱桃，强调‘内衣用香包’定位",
+          "composition": "中心构图：香包居中；背景为木质衣架与叠放衣物；左下深蓝蕾丝内衣、右下樱桃与香水瓶形成三角平衡",
+          "palette": "暖木色+深红+藏蓝+米白，主色调沉稳雅致",
+          "russian_hierarchy": "АРОМАТ LAST CHERRY（最大）→ Саше для белья（次大）→ 图标说明（最小）",
+          "dimension_marking": "未标注尺寸",
+          "complements": "图标化功能标签（衣柜/无喷雾）强化使用场景与安全属性"
+        },
+        {
+          "id": "ref-4621326855-02",
+          "file": "02.webp",
+          "role": "对比强化：借iPhone Pro Max高价值单品建立品质联想",
+          "subject_coverage": "橙色iPhone背壳+香包+樱桃+衣橱，突出‘同款香型’关联",
+          "composition": "左大右小分层：手机占左半屏，香包与樱桃置于右下，箭头引导视线关联",
+          "palette": "亮橙+深红+灰蓝，对比强烈，吸引眼球",
+          "russian_hierarchy": "Это iPhone 17 Pro Max（顶部）→ А это саше...（中部箭头指向）→ Ароматическое саше...（底部）",
+          "dimension_marking": "未标注尺寸",
+          "complements": "通过‘这是…那是…’句式制造认知锚点，重复‘Last Cherry’强化香型记忆"
+        },
+        {
+          "id": "ref-4621326855-03",
+          "file": "03.webp",
+          "role": "成分解析页：香气金字塔结构说明",
+          "subject_coverage": "三阶香调图文对应：顶调（樱桃/绿叶）、中调（樱花/杏仁）、基调（香草/麝香）",
+          "composition": "垂直三栏信息卡+实物摄影组合，顶部标题统领，每层配高清植物素材",
+          "palette": "白底+深红标题+自然色系实物（红/粉/棕/米），干净专业",
+          "russian_hierarchy": "ПИРАМИДА АРОМАТА ЧЕРЕШНЯ（顶部粗体）→ 各调性标题（加粗）→ 成分词组（常规）",
+          "dimension_marking": "未标注尺寸",
+          "complements": "用真实植物图像替代抽象描述，增强可信度；重复‘Черешня’贯穿三层"
+        },
+        {
+          "id": "ref-4621326855-04",
+          "file": "04.webp",
+          "role": "使用方法演示：开袋即用的便捷性",
+          "subject_coverage": "手部操作特写：取出香包放入抽屉内衣物间",
+          "composition": "近景手持+抽屉内部视角，焦点在香包与衣物接触点",
+          "palette": "浅木色+天蓝衬衫+肉粉内衬，柔和生活化",
+          "russian_hierarchy": "Снимите плёнку — и в комод（顶部大字）→ Внутри — одно готовое саше（中）→ 底部小字说明保鲜原理",
+          "dimension_marking": "未标注尺寸",
+          "complements": "强调‘无需打开香包’的免维护设计，与ref-01-01图标呼应"
+        },
+        {
+          "id": "ref-4621326855-05",
+          "file": "05.webp",
+          "role": "场景全景复现：柜体收纳整合展示",
+          "subject_coverage": "四格木柜全貌+香包在内衣区特写+底部独立香包放大图",
+          "composition": "上图环境全景，下图产品细节，双层信息结构",
+          "palette": "原木色柜体+蓝/灰/米衣物+深蓝内衣+红樱桃，统一协调",
+          "russian_hierarchy": "Аромасаше для белья Last Cherry（顶部）→ 图标标签复现（底部）",
+          "dimension_marking": "未标注尺寸",
+          "complements": "重复ref-01-01的图标系统，强化‘衣柜&内衣’‘无喷雾’双重认知"
+        },
+        {
+          "id": "ref-4621326855-06",
+          "file": "06.webp",
+          "role": "多点应用示意：同一香包可置于不同位置",
+          "subject_coverage": "抽屉内衬衫旁+层板毛衣下，两处放置实拍",
+          "composition": "斜角透视柜体，绿色箭头标注两处香包位置，文字说明‘一包=一柜’",
+          "palette": "浅橡木+蓝/粉织物+香包内容物，自然光感",
+          "russian_hierarchy": "Одна полка — одно саше / Один ящик — одно саше（双行并列，字号一致）",
+          "dimension_marking": "未标注尺寸",
+          "complements": "用‘1:1’数量关系简化用户决策，避免过量使用疑虑"
+        },
+        {
+          "id": "ref-4621326855-07",
+          "file": "07.webp",
+          "role": "情感体验收束：用户感官反馈特写",
+          "subject_coverage": "女性闭眼嗅闻香包，背景虚化衣橱，突出愉悦感",
+          "composition": "右侧人像+左侧产品手持，浅景深聚焦面部微表情与香包细节",
+          "palette": "柔光白+肤色+香包暖调，温馨治愈",
+          "russian_hierarchy": "Свежесть в каждой детали（顶部）→ Откройте шкаф...（中，引导动作）",
+          "dimension_marking": "未标注尺寸",
+          "complements": "将功能转化为情绪价值，承接前序所有场景，完成‘使用→感受’闭环"
+        },
+        {
+          "id": "ref-4621326855-08",
+          "file": "08.webp",
+          "role": "原料背书页：天然成分清单",
+          "subject_coverage": "香包平铺+枝条花卉点缀，左侧列四项成分",
+          "composition": "左文右图不对称布局，阳光投射阴影增强质感",
+          "palette": "浅木桌+透明网袋+粉黄花瓣+绿枝，清新通透",
+          "russian_hierarchy": "Натуральный состав（标题）→ 四项成分垂直排列（等重字体）",
+          "dimension_marking": "未标注尺寸",
+          "complements": "以‘Соль’为首项弱化化学感，‘Лепестки розы/календулы’具象化天然来源"
+        },
+        {
+          "id": "ref-4621326855-09",
+          "file": "09.webp",
+          "role": "final benefit highlight card",
+          "subject_coverage": "product longevity claim (up to 180 days)",
+          "composition": "hand holding transparent sachet with gel beads and dried petals; iridescent aroma vapor graphic above; top-aligned headline",
+          "palette": "light blue background, white sachet, yellow/maroon petals, black text, green accent line",
+          "russian_hierarchy": "Аромат (primary), до 180 дней (secondary, large bold), green underline as visual separator",
+          "dimension_marking": "not visible",
+          "complements": "reinforces scent duration after earlier cards showed packaging, usage, or ingredients"
+        }
+      ],
+      "techniques": [
+        "重复核心视觉元素（香包形态、樱桃、衣柜场景）构建品牌识别一致性",
+        "俄语层级排版遵循F型阅读动线，关键信息前置加粗",
+        "图标系统跨卡片复用（衣柜/无喷雾）降低认知负荷",
+        "从功能→成分→使用→情感→原料，递进式说服路径",
+        "实物摄影为主，避免插画，强化真实可信感",
+        "benefit-first headline placement",
+        "visual metaphor for scent diffusion (iridescent vapor)",
+        "human hand for scale and relatability",
+        "color contrast for key numeric claim"
+      ]
+    },
+    {
+      "case": "5487880112",
+      "source": "https://www.ozon.ru/product/vakuumnye-pakety-dlya-hraneniya-bez-nasosa-i-pylesosa-obemnye-dlya-odeyal-i-podushek-5487880112/",
+      "cards": [
+        {
+          "id": "ref-5487880112-01",
+          "file": "01.webp",
+          "role": "主视觉场景图：母女共用真空压缩袋，强调家庭实用与情感共鸣",
+          "subject_coverage": "产品使用场景（压缩衣物）、核心卖点（省空间70%、防尘防潮、快速排气）",
+          "composition": "左中人物互动+右上尺寸标注+右侧三图标卖点+底部品牌标识；画面饱满，动线从人物→产品→图标",
+          "palette": "蓝青主色（标题/尺寸框）+粉紫黄点缀（袋体图案）+米白暖调（人物/背景）",
+          "russian_hierarchy": "ВАКУУМНЫЙ ПАКЕТ > ДЛЯ ХРАНЕНИЯ ВЕЩЕЙ > [尺寸] > [三卖点图标] > ПОРЯДОК В ДОМЕ",
+          "dimension_marking": "80×60 ×30 см（右上角蓝框）",
+          "complements": "堆叠毛巾实物对比、衣橱背景强化收纳语境"
+        },
+        {
+          "id": "ref-5487880112-02",
+          "file": "02.webp",
+          "role": "产品正面特写+规格与兼容性说明，转向理性参数展示",
+          "subject_coverage": "产品外观、尺寸复现、材质声明（不透气不透风）、适用物品数量（3–5件衣/8–10件被）",
+          "composition": "中央立袋主体+左侧质量徽章+右侧三卖点+底部材质说明；结构对称，信息分层清晰",
+          "palette": "同前主色系，新增粉底白字‘PREMIUM КАЧЕСТВО’圆形徽章强化信任感",
+          "russian_hierarchy": "ВАКУУМНЫЙ ПАКЕТ > ДЛЯ ХРАНЕНИЯ ВЕЩЕЙ > РАЗМЕР > [三卖点] > ВМЕСТИМОСТЬ > PREMIUM КАЧЕСТВО",
+          "dimension_marking": "80×60 ×30 см（右上蓝框），另标‘РАЗМЕР’字样",
+          "complements": "叠放衣物小图示、右下薰衣草枝条增添生活气息"
+        },
+        {
+          "id": "ref-5487880112-03",
+          "file": "03.webp",
+          "role": "效果对比图：压缩前后体积变化，强化‘省空间’核心价值",
+          "subject_coverage": "压缩效率可视化（‘до’ vs ‘после’）、材质重申、品质背书",
+          "composition": "上半部产品实拍+右侧四图标卖点；下半部横幅对比图（左堆叠衣物→右压缩袋）；底部星标品质声明",
+          "palette": "延续蓝粉主调，对比区用粉底白字‘ЭКОНОМИЯ МЕСТА ДО 70%’突出数据",
+          "russian_hierarchy": "ВАКУУМНЫЙ ПАКЕТ > ДЛЯ ХРАНЕНИЯ ВЕЩЕЙ > РАЗМЕР > [四卖点图标] > ЭКОНОМИЯ МЕСТА ДО 70% > ПРЕМИУМ КАЧЕСТВО",
+          "dimension_marking": "80×60 ×30 см（左上绿框）",
+          "complements": "背景衣架虚化暗示收纳场景；无额外配件展示"
+        },
+        {
+          "id": "ref-5487880112-04",
+          "file": "04.webp",
+          "role": "多场景应用图：柜内/床下/行李箱，拓展使用边界",
+          "subject_coverage": "三大使用场景（衣柜、床底、旅行）、对应优势（整洁防护/非日常衣物存放/便携）",
+          "composition": "三栏垂直布局（上-中-下），每栏含实景图+图标+文字说明；底部四小图标总结共性优势",
+          "palette": "蓝青信息块统一视觉，实景图保持自然色调，避免色彩冲突",
+          "russian_hierarchy": "УНИВЕРСАЛЬНОЕ ПРИМЕНЕНИЕ > Экономия места в вашем доме > [三场景标题+描述] > [四底部图标标签]",
+          "dimension_marking": "未直接标注尺寸，依赖前序卡片建立认知",
+          "complements": "图标标准化（衣柜/床/行李箱线稿），增强可读性；底部四标签为功能凝练"
+        },
+        {
+          "id": "ref-5487880112-05",
+          "file": "05.webp",
+          "role": "内容容量图解：明确单袋容纳物种类与数量，解决用户决策疑虑",
+          "subject_coverage": "具体装载能力（8–10件羽绒服 / 3–5件衣服 / 4–6个枕头）、四大核心保障（省空间、防护、密封、便捷）",
+          "composition": "中心压缩袋+三圆圈图示环绕（左上羽绒服→右上衣物→下方枕头），箭头引导流程；底部四盾形图标列优势",
+          "palette": "粉底主背景，彩色圆点袋体呼应前卡；盾形图标用浅粉/蓝/黄/绿区分功能",
+          "russian_hierarchy": "ЧТО ПОМЕСТИТСЯ В 1 ПАКЕТ? > [三容量项] > [四保障图标] > ИДЕАЛЬНО ДЛЯ ОБЪЕМНЫХ ВЕЩЕЙ!",
+          "dimension_marking": "未重复标注尺寸，隐含承接前序",
+          "complements": "箭头与虚线连接强化逻辑流；‘ИДЕАЛЬНО…’标语收尾提升转化意图"
+        },
+        {
+          "id": "ref-5487880112-06",
+          "file": "06.webp",
+          "role": "空间效率强化图：柜格‘Before/After’对比，量化‘3倍容量’主张",
+          "subject_coverage": "视觉化收纳增益（‘вмещает в 3 раза больше’）、四大特性复述（省空间、防尘潮、防虫、材质）",
+          "composition": "左右分屏对比（左杂乱堆叠×红叉 / 右整齐单袋√绿勾）；下方四图标+左下70%圆标强化数据",
+          "palette": "高对比红/绿信号色突出状态差异；蓝青图标保持系统一致性",
+          "russian_hierarchy": "ОСВОБОДИТЕ МЕСТО В ШКАФУ > ВМЕЩАЕТ В 3 РАЗА БОЛЬШЕ ВЕЩЕЙ > [四图标] > 70% ЭКОНОМИЯ МЕСТА",
+          "dimension_marking": "未标尺寸，依赖上下文",
+          "complements": "‘ДО/ПОСЛЕ’标签直给结论；底部单袋平铺图补充产品细节"
+        },
+        {
+          "id": "ref-5487880112-07",
+          "file": "07.webp",
+          "role": "结构细节图：阀口与双拉链密封机制特写",
+          "subject_coverage": "技术细节（改进阀口排气快、双层密封防漏气）、附赠夹子、长期存储保障",
+          "composition": "左右分栏：左为部件拆解图+文字说明；右为动态气流示意+密封效果；底部两模块（夹子+长效存储）",
+          "palette": "浅灰白背景突出部件；蓝/粉/白配色维持品牌识别；青蓝信息框统一风格",
+          "russian_hierarchy": "4 НАДЁЖНАЯ ГЕРМЕТИЧНОСТЬ > [阀口] > [双拉链] > [夹子] > 100% ЗАЩИТА ОТ СДУВАНИЯ > ДЛИТЕЛЬНОЕ ХРАНЕНИЕ",
+          "dimension_marking": "无尺寸标注",
+          "complements": "气流动画箭头增强理解；‘В КОМПЛЕКТЕ’明确赠品价值"
+        },
+        {
+          "id": "ref-5487880112-08",
+          "file": "08.webp",
+          "role": "综合防护图：六维防护能力全景展示，收束产品价值主张",
+          "subject_coverage": "六大防护维度（湿气、灰尘、霉菌、飞蛾、霉斑、异味）、材质升级（PA+PE）、不皱不变形承诺",
+          "composition": "中心产品立袋+六盾形图标环布（上2/左1/右1/下2）；顶部编号‘5’与标题；底部双蓝条声明材质与物理特性",
+          "palette": "浅蓝气泡背景营造洁净感；盾牌图标用差异化图形（水滴/风/蝴蝶/霉菌/鼻/叶）匹配功能",
+          "russian_hierarchy": "5 ПОЛНАЯ ЗАЩИТА ВАШИХ ВЕЩЕЙ > ЧИСТОТА • СВЕЖЕСТЬ • ДОЛГОВЕЧНОСТЬ > [六防护项] > ПРОЧНЫЙ МАТЕРИАЛ PA+PE | НЕ РВЁТСЯ",
+          "dimension_marking": "无尺寸标注",
+          "complements": "‘PA+PE’专业术语提升可信度；‘НЕ РВЁТСЯ и не протекает’口语化强化记忆"
+        },
+        {
+          "id": "ref-5487880112-09",
+          "file": "09.webp",
+          "role": "usage instructions infographic",
+          "subject_coverage": "4-step vacuum sealing process (fold, seal, evacuate, close lid) + optimization tips",
+          "composition": "Left column: numbered steps with photos; right column: benefit icons with Russian labels; bottom row: 4 benefit icons with text",
+          "palette": "Teal, pink, white, red accents; clean vector-style layout",
+          "russian_hierarchy": "Main title 'КАК ИСПОЛЬЗОВАТЬ?', subheading '4 ПРОСТЫХ ШАГА', then numbered steps and right-column features in descending importance",
+          "dimension_marking": "Not visible",
+          "complements": "Adds procedural clarity after product intro; repeats visual motifs (e.g., hands, vacuum hose) from earlier cards; avoids redundant text by using concise phrases"
+        },
+        {
+          "id": "ref-5487880112-10",
+          "file": "10.webp",
+          "role": "product specification & value proposition card",
+          "subject_coverage": "Cube-shaped bag dimensions (60×30×80 cm), capacity claim, material benefits, use cases, trust badges",
+          "composition": "Central 3D bag image with dimension lines; left-side icon list; middle comparison banner; bottom circular use-case icons; pink CTA bar",
+          "palette": "White base with pastel multicolor pattern (pink, purple, yellow, teal); pink CTA bar; teal headings",
+          "russian_hierarchy": "Top: 'ОБЪЁМНЫЙ ПАКЕТ ФОРМА КУБА'; subtitle 'МАКСИМУМ МЕСТА — МИНИМУМ ОБЪЁМА'; then feature icons left, comparison center, use cases bottom",
+          "dimension_marking": "Explicit: 60 см (width), 30 см (depth), 80 см (height) on bag image",
+          "complements": "Concludes sequence with concrete specs and social proof (5-star, 'тысяч покупателей'); reinforces prior claims (e.g., space saving, durability); repeats color scheme and icon style for consistency"
+        }
+      ],
+      "techniques": [
+        "场景化叙事递进（使用→效果→容量→场景→细节→防护）",
+        "Before/After对比强化感知价值",
+        "图标系统化（统一形状/配色/位置）确保信息可扫描",
+        "关键数据重复但形式变化（70%省空间出现4次，尺寸出现3次）",
+        "俄语层级标题采用大小写+颜色区分主次（大写粗体为主标题，小写细体为副文）",
+        "人物出镜仅限首卡，后续转为产品/结构主导以维持专业感",
+        "Numbered procedural illustration",
+        "Dual-column benefit highlighting",
+        "Dimension annotation on product render",
+        "Circular use-case iconography",
+        "Consistent pastel palette across sequence",
+        "Russian-centric typographic hierarchy"
+      ]
+    },
+    {
+      "case": "6058774631",
+      "source": "https://www.ozon.ru/product/prozrachnyypakety-termousadochnye-60x70-sm-50-sht-prozrachnyy-6058774631/",
+      "cards": [
+        {
+          "id": "ref-6058774631-01",
+          "file": "01.webp",
+          "role": "主推卖点卡：核心价值与规格",
+          "subject_coverage": "产品核心功能（防尘）、适用场景、尺寸与数量",
+          "composition": "人物+产品主图居右，左侧竖排四图标卖点，底部双信息框（尺寸/数量）",
+          "palette": "白/米白（产品与人物衣着）、深绿（主标题与图标底色）、浅绿（副标题背景）",
+          "russian_hierarchy": "主标题‘СОХРАНЯЙТЕ ТЕХНИКУ ЧИСТОЙ И ЗАЩИЩЕННОЙ’ > 副标题‘Надежная защита от пыли...’ > 四图标短语 > 底部尺寸/数量数据",
+          "dimension_marking": "60*70cm + 50 шт 明确标注于底部绿色与白色信息框",
+          "complements": "首图建立情感信任（微笑女性），明确产品为透明防尘罩，非一次性塑料袋"
+        },
+        {
+          "id": "ref-6058774631-02",
+          "file": "02.webp",
+          "role": "材质与结构细节卡",
+          "subject_coverage": "材料透明性、弹性边、可重复使用性、防尘效果",
+          "composition": "中心产品特写+四环形放大标注（左上：材质；左下：弹性边；右上：防尘；右下：可重复使用）",
+          "palette": "延续白/木色厨房背景，深绿文字+浅绿圆角标签，突出细节对比",
+          "russian_hierarchy": "顶部横幅标题 > 四个标注短语（均含关键词如‘ПРОЗРАЧНЫЙ’, ‘ЭЛАСТИЧНЫЙ’）",
+          "dimension_marking": "未标注具体尺寸",
+          "complements": "补充01号卡未展示的物理结构特征，强化‘可重复使用’可信度，通过电水壶等背景物暗示多设备兼容"
+        },
+        {
+          "id": "ref-6058774631-03",
+          "file": "03.webp",
+          "role": "效果对比卡",
+          "subject_coverage": "使用前后视觉对比（落尘 vs 清洁防护）",
+          "composition": "左右分屏‘ДО’/‘ПОСЛЕ’，下方统一行动指令文本",
+          "palette": "高对比度：左侧略灰暗（未防护），右侧明亮洁净（已防护），文字深绿统一",
+          "russian_hierarchy": "顶部‘ДО’/‘ПОСЛЕ’大字 > 底部行动号召句‘Накрывайте технику...’",
+          "dimension_marking": "未标注",
+          "complements": "用视觉证据支撑‘防尘’主张，解决用户对实际效果的疑虑；重复使用同一空气炸锅增强一致性"
+        },
+        {
+          "id": "ref-6058774631-04",
+          "file": "04.webp",
+          "role": "场景应用广度卡",
+          "subject_coverage": "多设备共存防护（电水壶、空气炸锅、烤箱）",
+          "composition": "三设备并列置于台面，统一覆盖罩，自然光环境，底部说明句",
+          "palette": "暖木色台面+白厨具+透明罩，深绿标题与底部说明文字",
+          "russian_hierarchy": "顶部标题‘ПОДДЕРЖИВАЙТЕ ПОРЯДОК...’ > 底部解释句",
+          "dimension_marking": "未标注",
+          "complements": "扩展02/03中单一设备场景，证明‘通用性’；与07卡形成呼应但更侧重台面收纳"
+        },
+        {
+          "id": "ref-6058774631-05",
+          "file": "05.webp",
+          "role": "使用教程卡",
+          "subject_coverage": "三步操作流程（展开→套上→完成）",
+          "composition": "垂直三段式图解，每段含编号、动作图、文字说明，箭头引导流程",
+          "palette": "统一浅绿背景块+深绿编号与文字，保持步骤清晰易读",
+          "russian_hierarchy": "顶部总标题 > 每步编号+动词短语（‘Раскройте’, ‘Наденьте’, ‘Готово’）",
+          "dimension_marking": "未标注",
+          "complements": "将抽象功能转化为具体行为，降低使用门槛；重复空气炸锅作为示范对象确保连贯性"
+        },
+        {
+          "id": "ref-6058774631-06",
+          "file": "06.webp",
+          "role": "材质性能强化卡",
+          "subject_coverage": "四重物理特性验证（双层、密封边、材质、承重）",
+          "composition": "四宫格特写：手拉边、手捏边、手触膜、装蔬果悬挂",
+          "palette": "纯白背景突出手部与透明膜细节，深绿勾选符号+文字标签",
+          "russian_hierarchy": "每格独立‘✓ + 短语’结构，无主标题，强调客观验证",
+          "dimension_marking": "未标注",
+          "complements": "回应潜在质量质疑（如易破、不密封），用实拍手法增强可信度；‘Высокая грузоподъемность’拓展用途至果蔬收纳"
+        },
+        {
+          "id": "ref-6058774631-07",
+          "file": "07.webp",
+          "role": "适配设备范围卡",
+          "subject_coverage": "四类典型小家电兼容性（咖啡机、电饭煲、空气炸锅、微波炉/烤箱）",
+          "composition": "2×2网格布局，每格一设备+罩+俄文标签，顶部总标题与适用说明",
+          "palette": "统一厨房背景，深绿标签底色，设备颜色多样但罩体一致透明",
+          "russian_hierarchy": "顶部主标题 > 副标题说明适用范围 > 四设备标签",
+          "dimension_marking": "未标注具体尺寸，但通过设备比例暗示罩体弹性适配",
+          "complements": "明确产品非仅限空气炸锅，扩大目标客群；与04卡互补（04为台面场景，07为设备类型）"
+        },
+        {
+          "id": "ref-6058774631-08",
+          "file": "08.webp",
+          "role": "多功能延展卡",
+          "subject_coverage": "三种延伸用途（台面存放、柜内收纳、搬家防护）",
+          "composition": "三横幅分层构图：台面→柜内→纸箱旁地面，每层带绿色标签说明",
+          "palette": "延续家居场景色调，绿色标签统一功能分类，突出‘一个罩子多场景’",
+          "russian_hierarchy": "顶部总标题‘ОДИН ЧЕХОЛ — МНОГО СПОСОБОВ...’ > 三层标签短语",
+          "dimension_marking": "未标注",
+          "complements": "升华产品价值，从‘防护’升维至‘空间组织与迁移保护’；重复空气炸锅与电水壶维持视觉锚点，避免认知断层"
+        },
+        {
+          "id": "ref-6058774631-09",
+          "file": "09.webp",
+          "role": "主卖点展示卡（功能优势+场景化陈列）",
+          "subject_coverage": "覆盖咖啡机、电饭煲、空气炸锅、微波炉四类小家电防尘罩使用场景",
+          "composition": "左上标题+四图标功能说明（盾牌/链条/星星/方格），下方四台覆膜家电呈三角构图，背景为明亮厨房台面与绿植，前景有杯碟与木质砧板增强生活感",
+          "palette": "主色：白+浅木色（环境）；辅色：深绿（标题与图标底色）；产品透明膜反光高亮，突出洁净感",
+          "russian_hierarchy": "主标题‘ЧЕХЛЫ ОТ ПЫЛИ ДЛЯ БЫТОВОЙ ТЕХНИКИ’最大号粗体；四功能点文字中等字号，图标居左对齐；无价格或CTA按钮",
+          "dimension_marking": "未标注具体尺寸，仅通过‘Универсальный размер для разных предметов’暗示通用性",
+          "complements": "绿植、陶瓷罐、柠檬、木质厨具作为环境补景，强化‘理想厨房整洁状态’叙事"
+        },
+        {
+          "id": "ref-6058774631-10",
+          "file": "10.webp",
+          "role": "补充场景卡（多设备兼容性验证）",
+          "subject_coverage": "扩展至五类设备：新增不锈钢电水壶，其余同前（咖啡机、电饭煲、微波炉、空气炸锅）",
+          "composition": "无文字信息；五台覆膜家电环形微散布局于大理石台面，左侧水槽与窗景引入自然光，右后方橱柜与砧板维持统一厨房语境",
+          "palette": "延续白/浅木/透明膜主调；不锈钢水壶提供金属灰反光对比；整体更偏自然光摄影风格，去商业化",
+          "russian_hierarchy": "无俄文文本，纯视觉传达",
+          "dimension_marking": "未标注尺寸",
+          "complements": "水槽、窗外绿植、橱柜把手、玻璃储物罐构成真实厨房动线，强化‘日常可用’可信度"
+        }
+      ],
+      "techniques": [
+        "分步递进式叙事：从价值主张（01）→细节佐证（02,06）→效果验证（03）→场景扩展（04,07）→操作指导（05）→价值升华（08）",
+        "视觉锚点复用：空气炸锅在01/02/03/05/07/08反复出现，建立强产品联想",
+        "俄语层级控制：主标题>副标题>图标短语>数据标签, 严格遵循信息降序",
+        "对比与并列结构：03（前后对比）、04/07/08（多设备/多场景并列）提升信息密度",
+        "功能外溢设计：06中‘装蔬果’暗示非厨房用途，08明确‘搬家防护’，拓展使用想象",
+        "双图递进：09图用图文强说服（功能罗列），10图用纯视觉弱说服（场景沉浸），避免信息过载",
+        "重复设备策略：咖啡机、电饭煲、微波炉、空气炸锅在两图中重复出现，但布局与角度变化（09正面略俯，10侧视+斜角），既强化产品普适性又防视觉疲劳",
+        "材质对比运用：09图中咖啡机为黑银配色突显高端感，10图换为全白咖啡机+不锈钢水壶，展示罩子适配不同材质表面",
+        "环境一致性控制：两图均采用相同台面纹理、窗位、绿植品种与光照方向，构建连贯品牌视觉语言"
+      ]
+    }
+  ],
+  "design": {
+    "reusable": [
+      "核心产品多角度复现（未上色/上色/包装/悬挂/使用中）以建立强视觉锚点",
+      "统一背景处理（如松枝虚化、厨房台面、节日布景）维持语境连贯性",
+      "图标系统跨卡片复用（如衣柜/无喷雾/防尘盾牌），降低认知负荷",
+      "俄语标题层级结构标准化：主卖点（大号粗体）→功能细节（中号）→参数/行动（小号色块内）",
+      "关键数据具象化（如‘8倍吸水’‘70%省空间’‘30×30 cm’）并重复出现于不同语境",
+      "人物出镜仅限首卡或情感卡，后续转为产品/结构主导以保专业感",
+      "网格/分栏/三段式等模块化构图提升信息可扫描性"
+    ],
+    "sequence": [
+      "1. 主视觉英雄图：产品全景+核心卖点+情感场景（建立第一印象与信任）",
+      "2. 产品细节特写：剥离干扰，聚焦形态/图案/工艺（强化识别一致性）",
+      "3. 功能验证/效果对比：前后对比、动态演示、量化数据（解决疑虑）",
+      "4. 使用流程指南：编号步骤+动作引导（降低参与门槛）",
+      "5. 场景扩展卡：多设备/多空间/多人群应用（拓展使用边界）",
+      "6. 情感转化卡：人物互动/赠礼/家庭价值（升维至情绪与社交）",
+      "7. 技术背书卡：材质/认证/安全标准（构建专业可信度）",
+      "8. 售后/保障/延伸用途卡：服务承诺与长期价值（完成决策闭环）"
+    ],
+    "layout": [
+      "对称式中心构图用于主推卡（焦点集中于产品盒/主体）",
+      "四宫格/2×2/3×3网格用于组件清单、多场景或功能罗列（提升信息密度与秩序感）",
+      "左文右图或上图下文用于技术说明卡（逻辑清晰，适配移动端阅读）",
+      "分屏对比（左右/上下）专用于效果验证（‘ДО/ПОСЛЕ’强感知）",
+      "放射状/环形布局用于防护维度或多优势汇总（视觉聚焦中心产品）",
+      "垂直三段式专用于教程卡（步骤流线自然）",
+      "斜角透视/微散布局用于场景沉浸卡（增强真实感，避免呆板）"
+    ],
+    "russian_typography": [
+      "主标题：全大写、粗体、高对比色（金/红/蓝）、3D/丝带/金属质感处理",
+      "副标题：中等字号、带底色横幅或丝带，动词短语优先（如‘СОБЕРИ САМ’）",
+      "参数标签：置于色块/圆标/箭头末端，使用项目符号或括号包裹（如‘• 30×30 см’）",
+      "层级缩进：次级信息缩进2–4字符或置于浅色背景框内，避免与主标题竞争",
+      "行动号召句：独立成行、加粗、常配勾选符号或箭头引导（如‘Снимите плёнку — и в комод’）",
+      "数字突出：关键数值（尺寸/数量/倍率）用更大字号或暖色（橙/黄）强调"
+    ],
+    "dimensions": [
+      "尺寸标注仅出现在前1–2张卡（主视觉与细节卡），使用明确单位（см/мкм/г/м²）与图形标尺（对角线/箭头）",
+      "物理尺寸优先标注长×宽×厚（如‘80×60×30 см’），非体积；克重/厚度等参数紧随其后",
+      "当产品为卷材/片材时，标注‘长度 × 宽度 × 厚度’或‘50 м × 38 см × 55 мкм’",
+      "尺寸标签采用高对比色块（红/黄/蓝底白字）置于画面右上/左下等视觉惯性区",
+      "后续卡片依赖视觉比例与上下文推断，不重复标注，避免信息冗余"
+    ],
+    "non_repetition": [
+      "同一产品图像最多复用3次，且每次调整角度/背景/光照（如烤鸡图在01/02/03微调）",
+      "功能主张重复但语境转换：如‘不残留’分别绑定‘安全’‘便利’‘通用’‘效果’四卡",
+      "场景轮替策略：车→电竞→窗槽→遥控器→出风口→纯材质，避免同类环境堆叠",
+      "内容差异化：同一卖点在不同卡中以‘图标示意→实图验证→数据量化→情感升华’递进呈现",
+      "避免连续两张纯文字卡；图文比例保持≥60%图像占比，纯文本卡仅用于认证/售后等必要环节",
+      "结尾卡采用纯视觉或新场景（如凝胶拉伸、香包嗅闻、真空袋平铺），作为记忆终帧"
+    ]
+  }
+}
