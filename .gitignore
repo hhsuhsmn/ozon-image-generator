@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.workspace.json
+.idea/
+.venv/
+__pycache__/
+*.pyc
+runs/
+reference-gallery/*
+!reference-gallery/README.md

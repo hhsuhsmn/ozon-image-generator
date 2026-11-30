@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ozon 套图工作台</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="top"><div class="brand"><span class="mark" aria-hidden="true">O</span><span>Ozon 套图工作台</span></div>
+    <span id="api-state" class="status">正在读取配置</span>
+    <button id="toggle-settings" class="secondary" type="button">目录设置</button>
+  </header>
+  <main>
+    <section id="settings" class="panel" hidden>
+      <h2>目录设置</h2>
+      <form id="settings-form"><label>1688 JSON 下载目录<input name="inbox" required></label>
+        <label>Ozon 参考套图目录<input name="references" required></label>
+        <label>任务与套图输出目录<input name="output" required></label>
+        <button type="submit">保存目录</button>
+      </form>
+    </section>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <div class="workspace">
+      <aside class="panel inbox">
+        <div class="section-head"><div><h2>采集文件</h2><small id="inbox-count">正在扫描</small></div></div>
+        <div id="files" class="files"></div>
+      </aside>
+      <div class="right">
+        <section class="panel product">
+          <div class="section-head"><h2>生成套图</h2><span id="ref-state" class="status"></span></div>
+          <div id="product"></div>
+          <div id="actions" hidden>
+            <label class="check"><input type="checkbox" id="image-api"> 使用配置的生图 API 生成背景</label>
+            <div class="button-row"><button id="generate" type="button">生成套图</button>
+              <button id="prepare" class="secondary" type="button">仅准备素材</button></div>
+          </div>
+        </section>
+        <section class="panel jobs">
+          <div class="section-head"><h2>任务与产物</h2></div>
+          <nav id="jobs" class="jobs-list" aria-label="生成任务"></nav>
+          <div id="job-detail"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
